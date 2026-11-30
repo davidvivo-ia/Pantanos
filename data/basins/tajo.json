@@ -3,9 +3,9 @@
   "name": "Tajo",
   "n_reservoirs": 51,
   "capacity_hm3": 11193.0,
-  "current_hm3": 6087.0,
-  "pct": 54.38,
-  "last_updated": "2026-11-23T19:46:42+00:00",
+  "current_hm3": 6417.0,
+  "pct": 57.33,
+  "last_updated": "2026-11-30T20:46:26+00:00",
   "history": [
     {
       "date": "1987-10-06",
@@ -10161,6 +10161,11 @@
       "date": "2026-11-17",
       "current_hm3": 6087.0,
       "pct": 54.38
+    },
+    {
+      "date": "2026-11-24",
+      "current_hm3": 6417.0,
+      "pct": 57.33
     }
   ]
 }

@@ -1,8 +1,8 @@
 {
-  "ran_at": "2026-11-23T19:46:43+00:00",
-  "previous_snapshot": "2026-11-10",
-  "current_snapshot": "2026-11-17",
-  "previous_pct": 53.33,
-  "current_pct": 54.95,
-  "delta_pct": 1.6200000000000045
+  "ran_at": "2026-11-30T20:46:26+00:00",
+  "previous_snapshot": "2026-11-17",
+  "current_snapshot": "2026-11-24",
+  "previous_pct": 54.95,
+  "current_pct": 56.43,
+  "delta_pct": 1.4799999999999969
 }

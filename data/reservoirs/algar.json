@@ -6,7 +6,7 @@
   "is_hydroelectric": false,
   "capacity_hm3": 6.0,
   "first_record": "2009-11-10",
-  "last_record": "2026-11-17",
+  "last_record": "2026-11-24",
   "levels": [
     {
       "date": "2009-11-10",
@@ -4452,11 +4452,16 @@
       "date": "2026-11-17",
       "volume_hm3": 0.0,
       "pct": 0.0
+    },
+    {
+      "date": "2026-11-24",
+      "volume_hm3": 0.0,
+      "pct": 0.0
     }
   ],
   "rainfall_local": [],
   "saih": [],
-  "last_updated": "2026-11-23T19:46:39+00:00",
+  "last_updated": "2026-11-30T20:46:22+00:00",
   "sources": [
     "MITECO"
   ]
