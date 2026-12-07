@@ -3,9 +3,9 @@
   "name": "Cuenca Mediterránea Andaluza",
   "n_reservoirs": 12,
   "capacity_hm3": 1250.0,
-  "current_hm3": 729.0,
-  "pct": 58.32,
-  "last_updated": "2026-11-30T20:46:26+00:00",
+  "current_hm3": 727.0,
+  "pct": 58.16,
+  "last_updated": "2026-12-07T21:20:49+00:00",
   "history": [
     {
       "date": "1988-01-05",
@@ -10156,6 +10156,11 @@
       "date": "2026-11-24",
       "current_hm3": 729.0,
       "pct": 58.32
+    },
+    {
+      "date": "2026-12-01",
+      "current_hm3": 727.0,
+      "pct": 58.16
     }
   ]
 }

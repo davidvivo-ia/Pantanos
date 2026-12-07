@@ -1,10 +1,10 @@
 {
-  "generated": "2026-11-30T20:46:26+00:00",
-  "snapshot_date": "2026-11-24",
+  "generated": "2026-12-07T21:20:49+00:00",
+  "snapshot_date": "2026-12-01",
   "national": {
     "capacity_hm3": 58620.0,
-    "current_hm3": 33080.0,
-    "pct": 56.43,
+    "current_hm3": 33053.0,
+    "pct": 56.39,
     "n_reservoirs": 402
   },
   "reservoirs": [
@@ -16,7 +16,7 @@
       "capacity_hm3": 6.0,
       "volume_hm3": 6.0,
       "pct": 100.0,
-      "date": "2026-11-24"
+      "date": "2026-12-01"
     },
     {
       "id": "serones",
@@ -26,7 +26,7 @@
       "capacity_hm3": 6.0,
       "volume_hm3": 6.0,
       "pct": 100.0,
-      "date": "2026-11-24"
+      "date": "2026-12-01"
     },
     {
       "id": "villagonzalo",
@@ -36,7 +36,7 @@
       "capacity_hm3": 6.0,
       "volume_hm3": 6.0,
       "pct": 100.0,
-      "date": "2026-11-24"
+      "date": "2026-12-01"
     },
     {
       "id": "molino-de-chincha",
@@ -46,7 +46,7 @@
       "capacity_hm3": 6.0,
       "volume_hm3": 6.0,
       "pct": 100.0,
-      "date": "2026-11-24"
+      "date": "2026-12-01"
     },
     {
       "id": "castilseras",
@@ -66,7 +66,7 @@
       "capacity_hm3": 11.0,
       "volume_hm3": 11.0,
       "pct": 100.0,
-      "date": "2026-11-24"
+      "date": "2026-12-01"
     },
     {
       "id": "dona-aldonza",
@@ -109,16 +109,6 @@
       "date": "2008-03-04"
     },
     {
-      "id": "flix",
-      "name": "Flix",
-      "basin": "ebro",
-      "basin_name": "Ebro",
-      "capacity_hm3": 11.0,
-      "volume_hm3": 11.0,
-      "pct": 100.0,
-      "date": "2026-11-24"
-    },
-    {
       "id": "negro-lago",
       "name": "Negro (Lago)",
       "basin": "ebro",
@@ -136,27 +126,17 @@
       "capacity_hm3": 18.0,
       "volume_hm3": 18.0,
       "pct": 100.0,
-      "date": "2026-11-24"
+      "date": "2026-12-01"
     },
     {
-      "id": "arcos-de-la-frontera",
-      "name": "Arcos de la Frontera",
-      "basin": "guadalete-barbate",
-      "basin_name": "Guadalete-Barbate",
-      "capacity_hm3": 14.0,
-      "volume_hm3": 14.0,
+      "id": "rioseco",
+      "name": "Rioseco",
+      "basin": "cantabrico-occidental",
+      "basin_name": "Cantábrico Occidental",
+      "capacity_hm3": 4.0,
+      "volume_hm3": 4.0,
       "pct": 100.0,
-      "date": "2026-11-24"
-    },
-    {
-      "id": "saucelle",
-      "name": "Saucelle",
-      "basin": "duero",
-      "basin_name": "Duero",
-      "capacity_hm3": 181.0,
-      "volume_hm3": 178.0,
-      "pct": 98.34,
-      "date": "2026-11-24"
+      "date": "2026-12-01"
     },
     {
       "id": "penarroya",
@@ -166,17 +146,27 @@
       "capacity_hm3": 51.0,
       "volume_hm3": 50.0,
       "pct": 98.04,
-      "date": "2026-11-24"
+      "date": "2026-12-01"
     },
     {
-      "id": "ribarroja",
-      "name": "Ribarroja",
-      "basin": "ebro",
-      "basin_name": "Ebro",
-      "capacity_hm3": 210.0,
-      "volume_hm3": 204.0,
-      "pct": 97.14,
-      "date": "2026-11-24"
+      "id": "cedillo",
+      "name": "Cedillo",
+      "basin": "tajo",
+      "basin_name": "Tajo",
+      "capacity_hm3": 260.0,
+      "volume_hm3": 253.0,
+      "pct": 97.31,
+      "date": "2026-12-01"
+    },
+    {
+      "id": "saucelle",
+      "name": "Saucelle",
+      "basin": "duero",
+      "basin_name": "Duero",
+      "capacity_hm3": 181.0,
+      "volume_hm3": 176.0,
+      "pct": 97.24,
+      "date": "2026-12-01"
     },
     {
       "id": "cordobilla",
@@ -189,6 +179,16 @@
       "date": "2012-06-19"
     },
     {
+      "id": "villalcampo",
+      "name": "Villalcampo",
+      "basin": "duero",
+      "basin_name": "Duero",
+      "capacity_hm3": 66.0,
+      "volume_hm3": 64.0,
+      "pct": 96.97,
+      "date": "2026-12-01"
+    },
+    {
       "id": "terradets",
       "name": "Terradets",
       "basin": "ebro",
@@ -196,17 +196,17 @@
       "capacity_hm3": 33.0,
       "volume_hm3": 32.0,
       "pct": 96.97,
-      "date": "2026-11-24"
+      "date": "2026-12-01"
     },
     {
-      "id": "villalcampo",
-      "name": "Villalcampo",
-      "basin": "duero",
-      "basin_name": "Duero",
-      "capacity_hm3": 66.0,
-      "volume_hm3": 63.0,
-      "pct": 95.45,
-      "date": "2026-11-24"
+      "id": "ribarroja",
+      "name": "Ribarroja",
+      "basin": "ebro",
+      "basin_name": "Ebro",
+      "capacity_hm3": 210.0,
+      "volume_hm3": 203.0,
+      "pct": 96.67,
+      "date": "2026-12-01"
     },
     {
       "id": "pedro-marin",
@@ -226,7 +226,7 @@
       "capacity_hm3": 18.0,
       "volume_hm3": 17.0,
       "pct": 94.44,
-      "date": "2026-11-24"
+      "date": "2026-12-01"
     },
     {
       "id": "aldeadavila",
@@ -236,7 +236,7 @@
       "capacity_hm3": 115.0,
       "volume_hm3": 108.0,
       "pct": 93.91,
-      "date": "2026-11-24"
+      "date": "2026-12-01"
     },
     {
       "id": "cavallers",
@@ -246,17 +246,37 @@
       "capacity_hm3": 16.0,
       "volume_hm3": 15.0,
       "pct": 93.75,
-      "date": "2026-11-24"
+      "date": "2026-12-01"
     },
     {
-      "id": "penarrubia",
-      "name": "Peñarrubia",
-      "basin": "mino-sil",
-      "basin_name": "Miño - Sil",
-      "capacity_hm3": 13.0,
-      "volume_hm3": 12.0,
-      "pct": 92.31,
-      "date": "2026-11-24"
+      "id": "torrejon-tajo-tietar",
+      "name": "Torrejón (Tajo - Tietar)",
+      "basin": "tajo",
+      "basin_name": "Tajo",
+      "capacity_hm3": 188.0,
+      "volume_hm3": 175.0,
+      "pct": 93.09,
+      "date": "2026-12-01"
+    },
+    {
+      "id": "arcos-de-la-frontera",
+      "name": "Arcos de la Frontera",
+      "basin": "guadalete-barbate",
+      "basin_name": "Guadalete-Barbate",
+      "capacity_hm3": 14.0,
+      "volume_hm3": 13.0,
+      "pct": 92.86,
+      "date": "2026-12-01"
+    },
+    {
+      "id": "arbon",
+      "name": "Arbón",
+      "basin": "cantabrico-occidental",
+      "basin_name": "Cantábrico Occidental",
+      "capacity_hm3": 41.0,
+      "volume_hm3": 38.0,
+      "pct": 92.68,
+      "date": "2026-12-01"
     },
     {
       "id": "guijo-de-granadilla",
@@ -266,37 +286,17 @@
       "capacity_hm3": 13.0,
       "volume_hm3": 12.0,
       "pct": 92.31,
-      "date": "2026-11-24"
+      "date": "2026-12-01"
     },
     {
-      "id": "cedillo",
-      "name": "Cedillo",
-      "basin": "tajo",
-      "basin_name": "Tajo",
-      "capacity_hm3": 260.0,
-      "volume_hm3": 237.0,
-      "pct": 91.15,
-      "date": "2026-11-24"
-    },
-    {
-      "id": "valparaiso",
-      "name": "Valparaíso",
-      "basin": "duero",
-      "basin_name": "Duero",
-      "capacity_hm3": 169.0,
-      "volume_hm3": 154.0,
-      "pct": 91.12,
-      "date": "2026-11-24"
-    },
-    {
-      "id": "montefurado",
-      "name": "Montefurado",
+      "id": "san-estevo",
+      "name": "San. Estevo",
       "basin": "mino-sil",
       "basin_name": "Miño - Sil",
-      "capacity_hm3": 11.0,
-      "volume_hm3": 10.0,
-      "pct": 90.91,
-      "date": "2026-11-24"
+      "capacity_hm3": 213.0,
+      "volume_hm3": 194.0,
+      "pct": 91.08,
+      "date": "2026-12-01"
     },
     {
       "id": "sequeiros",
@@ -306,7 +306,7 @@
       "capacity_hm3": 11.0,
       "volume_hm3": 10.0,
       "pct": 90.91,
-      "date": "2026-11-24"
+      "date": "2026-12-01"
     },
     {
       "id": "castrejon",
@@ -316,7 +316,7 @@
       "capacity_hm3": 44.0,
       "volume_hm3": 40.0,
       "pct": 90.91,
-      "date": "2026-11-24"
+      "date": "2026-12-01"
     },
     {
       "id": "aguijon-el",
@@ -326,7 +326,17 @@
       "capacity_hm3": 11.0,
       "volume_hm3": 10.0,
       "pct": 90.91,
-      "date": "2026-11-24"
+      "date": "2026-12-01"
+    },
+    {
+      "id": "flix",
+      "name": "Flix",
+      "basin": "ebro",
+      "basin_name": "Ebro",
+      "capacity_hm3": 11.0,
+      "volume_hm3": 10.0,
+      "pct": 90.91,
+      "date": "2026-12-01"
     },
     {
       "id": "valdeobispo",
@@ -336,7 +346,17 @@
       "capacity_hm3": 53.0,
       "volume_hm3": 48.0,
       "pct": 90.57,
-      "date": "2026-11-24"
+      "date": "2026-12-01"
+    },
+    {
+      "id": "valparaiso",
+      "name": "Valparaíso",
+      "basin": "duero",
+      "basin_name": "Duero",
+      "capacity_hm3": 169.0,
+      "volume_hm3": 153.0,
+      "pct": 90.53,
+      "date": "2026-12-01"
     },
     {
       "id": "san-martino",
@@ -346,7 +366,7 @@
       "capacity_hm3": 10.0,
       "volume_hm3": 9.0,
       "pct": 90.0,
-      "date": "2026-11-24"
+      "date": "2026-12-01"
     },
     {
       "id": "carpio-el",
@@ -366,7 +386,7 @@
       "capacity_hm3": 10.0,
       "volume_hm3": 9.0,
       "pct": 90.0,
-      "date": "2026-11-24"
+      "date": "2026-12-01"
     },
     {
       "id": "sistema-lagos-espot",
@@ -376,17 +396,7 @@
       "capacity_hm3": 10.0,
       "volume_hm3": 9.0,
       "pct": 90.0,
-      "date": "2026-11-24"
-    },
-    {
-      "id": "torrejon-tajo-tietar",
-      "name": "Torrejón (Tajo - Tietar)",
-      "basin": "tajo",
-      "basin_name": "Tajo",
-      "capacity_hm3": 188.0,
-      "volume_hm3": 169.0,
-      "pct": 89.89,
-      "date": "2026-11-24"
+      "date": "2026-12-01"
     },
     {
       "id": "agavanzal-na-sa-de",
@@ -396,7 +406,7 @@
       "capacity_hm3": 36.0,
       "volume_hm3": 32.0,
       "pct": 88.89,
-      "date": "2026-11-24"
+      "date": "2026-12-01"
     },
     {
       "id": "villalba-de-los-barros",
@@ -406,17 +416,17 @@
       "capacity_hm3": 106.0,
       "volume_hm3": 94.0,
       "pct": 88.68,
-      "date": "2026-11-24"
+      "date": "2026-12-01"
     },
     {
-      "id": "los-molinos",
-      "name": "Los Molinos",
-      "basin": "guadiana",
-      "basin_name": "Guadiana",
-      "capacity_hm3": 34.0,
-      "volume_hm3": 30.0,
-      "pct": 88.24,
-      "date": "2026-11-24"
+      "id": "castrelo",
+      "name": "Castrelo",
+      "basin": "mino-sil",
+      "basin_name": "Miño - Sil",
+      "capacity_hm3": 60.0,
+      "volume_hm3": 53.0,
+      "pct": 88.33,
+      "date": "2026-12-01"
     },
     {
       "id": "sant-pons",
@@ -426,17 +436,7 @@
       "capacity_hm3": 25.0,
       "volume_hm3": 22.0,
       "pct": 88.0,
-      "date": "2026-11-24"
-    },
-    {
-      "id": "arbon",
-      "name": "Arbón",
-      "basin": "cantabrico-occidental",
-      "basin_name": "Cantábrico Occidental",
-      "capacity_hm3": 41.0,
-      "volume_hm3": 36.0,
-      "pct": 87.8,
-      "date": "2026-11-24"
+      "date": "2026-12-01"
     },
     {
       "id": "odiel",
@@ -446,7 +446,7 @@
       "capacity_hm3": 8.0,
       "volume_hm3": 7.0,
       "pct": 87.5,
-      "date": "2026-11-24"
+      "date": "2026-12-01"
     },
     {
       "id": "bolarque",
@@ -456,17 +456,7 @@
       "capacity_hm3": 31.0,
       "volume_hm3": 27.0,
       "pct": 87.1,
-      "date": "2026-11-24"
-    },
-    {
-      "id": "san-estevo",
-      "name": "San. Estevo",
-      "basin": "mino-sil",
-      "basin_name": "Miño - Sil",
-      "capacity_hm3": 213.0,
-      "volume_hm3": 185.0,
-      "pct": 86.85,
-      "date": "2026-11-24"
+      "date": "2026-12-01"
     },
     {
       "id": "aracena",
@@ -476,17 +466,7 @@
       "capacity_hm3": 129.0,
       "volume_hm3": 112.0,
       "pct": 86.82,
-      "date": "2026-11-24"
-    },
-    {
-      "id": "montoro",
-      "name": "Montoro",
-      "basin": "guadalquivir",
-      "basin_name": "Guadalquivir",
-      "capacity_hm3": 105.0,
-      "volume_hm3": 91.0,
-      "pct": 86.67,
-      "date": "2026-11-24"
+      "date": "2026-12-01"
     },
     {
       "id": "ponton-alto-el",
@@ -496,7 +476,7 @@
       "capacity_hm3": 7.0,
       "volume_hm3": 6.0,
       "pct": 85.71,
-      "date": "2026-11-24"
+      "date": "2026-12-01"
     },
     {
       "id": "almoguera",
@@ -506,7 +486,7 @@
       "capacity_hm3": 7.0,
       "volume_hm3": 6.0,
       "pct": 85.71,
-      "date": "2026-11-24"
+      "date": "2026-12-01"
     },
     {
       "id": "pto-vallehermoso",
@@ -516,7 +496,17 @@
       "capacity_hm3": 7.0,
       "volume_hm3": 6.0,
       "pct": 85.71,
-      "date": "2026-11-24"
+      "date": "2026-12-01"
+    },
+    {
+      "id": "montoro",
+      "name": "Montoro",
+      "basin": "guadalquivir",
+      "basin_name": "Guadalquivir",
+      "capacity_hm3": 105.0,
+      "volume_hm3": 90.0,
+      "pct": 85.71,
+      "date": "2026-12-01"
     },
     {
       "id": "alcaniz-estanca",
@@ -526,7 +516,47 @@
       "capacity_hm3": 7.0,
       "volume_hm3": 6.0,
       "pct": 85.71,
-      "date": "2026-11-24"
+      "date": "2026-12-01"
+    },
+    {
+      "id": "vellon-el-pedrezuela",
+      "name": "Vellón,El-(Pedrezuela)",
+      "basin": "tajo",
+      "basin_name": "Tajo",
+      "capacity_hm3": 41.0,
+      "volume_hm3": 35.0,
+      "pct": 85.37,
+      "date": "2026-12-01"
+    },
+    {
+      "id": "los-molinos",
+      "name": "Los Molinos",
+      "basin": "guadiana",
+      "basin_name": "Guadiana",
+      "capacity_hm3": 34.0,
+      "volume_hm3": 29.0,
+      "pct": 85.29,
+      "date": "2026-12-01"
+    },
+    {
+      "id": "sobron",
+      "name": "Sobrón",
+      "basin": "ebro",
+      "basin_name": "Ebro",
+      "capacity_hm3": 20.0,
+      "volume_hm3": 17.0,
+      "pct": 85.0,
+      "date": "2026-12-01"
+    },
+    {
+      "id": "andevalo",
+      "name": "Andévalo",
+      "basin": "guadiana",
+      "basin_name": "Guadiana",
+      "capacity_hm3": 634.0,
+      "volume_hm3": 538.0,
+      "pct": 84.86,
+      "date": "2026-12-01"
     },
     {
       "id": "el-portillo",
@@ -536,17 +566,17 @@
       "capacity_hm3": 33.0,
       "volume_hm3": 28.0,
       "pct": 84.85,
-      "date": "2026-11-24"
+      "date": "2026-12-01"
     },
     {
-      "id": "andevalo",
-      "name": "Andévalo",
-      "basin": "guadiana",
-      "basin_name": "Guadiana",
-      "capacity_hm3": 634.0,
-      "volume_hm3": 537.0,
-      "pct": 84.7,
-      "date": "2026-11-24"
+      "id": "penarrubia",
+      "name": "Peñarrubia",
+      "basin": "mino-sil",
+      "basin_name": "Miño - Sil",
+      "capacity_hm3": 13.0,
+      "volume_hm3": 11.0,
+      "pct": 84.62,
+      "date": "2026-12-01"
     },
     {
       "id": "frieira",
@@ -556,17 +586,7 @@
       "capacity_hm3": 44.0,
       "volume_hm3": 37.0,
       "pct": 84.09,
-      "date": "2026-11-24"
-    },
-    {
-      "id": "peares-os",
-      "name": "Peares, Os",
-      "basin": "mino-sil",
-      "basin_name": "Miño - Sil",
-      "capacity_hm3": 182.0,
-      "volume_hm3": 153.0,
-      "pct": 84.07,
-      "date": "2026-11-24"
+      "date": "2026-12-01"
     },
     {
       "id": "guadalcacin-ii",
@@ -574,9 +594,19 @@
       "basin": "guadalete-barbate",
       "basin_name": "Guadalete-Barbate",
       "capacity_hm3": 800.0,
-      "volume_hm3": 669.0,
-      "pct": 83.62,
-      "date": "2026-11-24"
+      "volume_hm3": 668.0,
+      "pct": 83.5,
+      "date": "2026-12-01"
+    },
+    {
+      "id": "la-baells",
+      "name": "La Baells",
+      "basin": "cuencas-internas-de-cataluna",
+      "basin_name": "Cuencas Internas de Cataluña",
+      "capacity_hm3": 115.0,
+      "volume_hm3": 96.0,
+      "pct": 83.48,
+      "date": "2026-12-01"
     },
     {
       "id": "san-pedro",
@@ -586,7 +616,7 @@
       "capacity_hm3": 6.0,
       "volume_hm3": 5.0,
       "pct": 83.33,
-      "date": "2026-11-24"
+      "date": "2026-12-01"
     },
     {
       "id": "guajaraz",
@@ -596,7 +626,17 @@
       "capacity_hm3": 18.0,
       "volume_hm3": 15.0,
       "pct": 83.33,
-      "date": "2026-11-24"
+      "date": "2026-12-01"
+    },
+    {
+      "id": "peares-os",
+      "name": "Peares, Os",
+      "basin": "mino-sil",
+      "basin_name": "Miño - Sil",
+      "capacity_hm3": 182.0,
+      "volume_hm3": 151.0,
+      "pct": 82.97,
+      "date": "2026-12-01"
     },
     {
       "id": "melonares-los",
@@ -604,39 +644,9 @@
       "basin": "guadalquivir",
       "basin_name": "Guadalquivir",
       "capacity_hm3": 186.0,
-      "volume_hm3": 155.0,
-      "pct": 83.33,
-      "date": "2026-11-24"
-    },
-    {
-      "id": "jerte-plasencia",
-      "name": "Jerte - Plasencia",
-      "basin": "tajo",
-      "basin_name": "Tajo",
-      "capacity_hm3": 59.0,
-      "volume_hm3": 49.0,
-      "pct": 83.05,
-      "date": "2026-11-24"
-    },
-    {
-      "id": "borbollon",
-      "name": "Borbollon",
-      "basin": "tajo",
-      "basin_name": "Tajo",
-      "capacity_hm3": 88.0,
-      "volume_hm3": 73.0,
-      "pct": 82.95,
-      "date": "2026-11-24"
-    },
-    {
-      "id": "vellon-el-pedrezuela",
-      "name": "Vellón,El-(Pedrezuela)",
-      "basin": "tajo",
-      "basin_name": "Tajo",
-      "capacity_hm3": 41.0,
-      "volume_hm3": 34.0,
-      "pct": 82.93,
-      "date": "2026-11-24"
+      "volume_hm3": 154.0,
+      "pct": 82.8,
+      "date": "2026-12-01"
     },
     {
       "id": "la-colada",
@@ -646,7 +656,7 @@
       "capacity_hm3": 58.0,
       "volume_hm3": 48.0,
       "pct": 82.76,
-      "date": "2026-11-24"
+      "date": "2026-12-01"
     },
     {
       "id": "sancho",
@@ -656,27 +666,27 @@
       "capacity_hm3": 58.0,
       "volume_hm3": 48.0,
       "pct": 82.76,
-      "date": "2026-11-24"
+      "date": "2026-12-01"
     },
     {
-      "id": "la-baells",
-      "name": "La Baells",
+      "id": "susqueda",
+      "name": "Susqueda",
       "basin": "cuencas-internas-de-cataluna",
       "basin_name": "Cuencas Internas de Cataluña",
-      "capacity_hm3": 115.0,
-      "volume_hm3": 95.0,
-      "pct": 82.61,
-      "date": "2026-11-24"
+      "capacity_hm3": 233.0,
+      "volume_hm3": 192.0,
+      "pct": 82.4,
+      "date": "2026-12-01"
     },
     {
-      "id": "llauset",
-      "name": "Llauset",
-      "basin": "ebro",
-      "basin_name": "Ebro",
+      "id": "velle",
+      "name": "Velle",
+      "basin": "mino-sil",
+      "basin_name": "Miño - Sil",
       "capacity_hm3": 17.0,
       "volume_hm3": 14.0,
       "pct": 82.35,
-      "date": "2026-11-24"
+      "date": "2026-12-01"
     },
     {
       "id": "cortes-ii",
@@ -686,7 +696,7 @@
       "capacity_hm3": 118.0,
       "volume_hm3": 97.0,
       "pct": 82.2,
-      "date": "2026-11-24"
+      "date": "2026-12-01"
     },
     {
       "id": "rules",
@@ -696,7 +706,27 @@
       "capacity_hm3": 111.0,
       "volume_hm3": 91.0,
       "pct": 81.98,
-      "date": "2026-11-24"
+      "date": "2026-12-01"
+    },
+    {
+      "id": "montefurado",
+      "name": "Montefurado",
+      "basin": "mino-sil",
+      "basin_name": "Miño - Sil",
+      "capacity_hm3": 11.0,
+      "volume_hm3": 9.0,
+      "pct": 81.82,
+      "date": "2026-12-01"
+    },
+    {
+      "id": "eiras",
+      "name": "Eiras",
+      "basin": "galicia-costa",
+      "basin_name": "Galicia Costa",
+      "capacity_hm3": 22.0,
+      "volume_hm3": 18.0,
+      "pct": 81.82,
+      "date": "2026-12-01"
     },
     {
       "id": "la-serena",
@@ -706,7 +736,7 @@
       "capacity_hm3": 3219.0,
       "volume_hm3": 2633.0,
       "pct": 81.8,
-      "date": "2026-11-24"
+      "date": "2026-12-01"
     },
     {
       "id": "piedra-aguda",
@@ -716,17 +746,7 @@
       "capacity_hm3": 16.0,
       "volume_hm3": 13.0,
       "pct": 81.25,
-      "date": "2026-11-24"
-    },
-    {
-      "id": "susqueda",
-      "name": "Susqueda",
-      "basin": "cuencas-internas-de-cataluna",
-      "basin_name": "Cuencas Internas de Cataluña",
-      "capacity_hm3": 233.0,
-      "volume_hm3": 189.0,
-      "pct": 81.12,
-      "date": "2026-11-24"
+      "date": "2026-12-01"
     },
     {
       "id": "alcala-del-rio",
@@ -746,17 +766,7 @@
       "capacity_hm3": 215.0,
       "volume_hm3": 173.0,
       "pct": 80.47,
-      "date": "2026-11-24"
-    },
-    {
-      "id": "guistolas",
-      "name": "Guístolas",
-      "basin": "mino-sil",
-      "basin_name": "Miño - Sil",
-      "capacity_hm3": 5.0,
-      "volume_hm3": 4.0,
-      "pct": 80.0,
-      "date": "2026-11-24"
+      "date": "2026-12-01"
     },
     {
       "id": "santa-eulalia",
@@ -766,7 +776,7 @@
       "capacity_hm3": 10.0,
       "volume_hm3": 8.0,
       "pct": 80.0,
-      "date": "2026-11-24"
+      "date": "2026-12-01"
     },
     {
       "id": "vencias-las",
@@ -776,7 +786,7 @@
       "capacity_hm3": 5.0,
       "volume_hm3": 4.0,
       "pct": 80.0,
-      "date": "2026-11-24"
+      "date": "2026-12-01"
     },
     {
       "id": "proserpina",
@@ -786,7 +796,7 @@
       "capacity_hm3": 5.0,
       "volume_hm3": 4.0,
       "pct": 80.0,
-      "date": "2026-11-24"
+      "date": "2026-12-01"
     },
     {
       "id": "tentudia",
@@ -796,7 +806,17 @@
       "capacity_hm3": 5.0,
       "volume_hm3": 4.0,
       "pct": 80.0,
-      "date": "2026-11-24"
+      "date": "2026-12-01"
+    },
+    {
+      "id": "siles",
+      "name": "Siles",
+      "basin": "guadalquivir",
+      "basin_name": "Guadalquivir",
+      "capacity_hm3": 30.0,
+      "volume_hm3": 24.0,
+      "pct": 80.0,
+      "date": "2026-12-01"
     },
     {
       "id": "vinuela-la",
@@ -806,7 +826,7 @@
       "capacity_hm3": 170.0,
       "volume_hm3": 136.0,
       "pct": 80.0,
-      "date": "2026-11-24"
+      "date": "2026-12-01"
     },
     {
       "id": "taibilla",
@@ -816,27 +836,27 @@
       "capacity_hm3": 10.0,
       "volume_hm3": 8.0,
       "pct": 80.0,
-      "date": "2026-11-24"
+      "date": "2026-12-01"
     },
     {
-      "id": "ip",
-      "name": "Ip",
+      "id": "nagore",
+      "name": "Nagore",
       "basin": "ebro",
       "basin_name": "Ebro",
       "capacity_hm3": 5.0,
       "volume_hm3": 4.0,
       "pct": 80.0,
-      "date": "2026-11-24"
+      "date": "2026-12-01"
     },
     {
-      "id": "sobron",
-      "name": "Sobrón",
-      "basin": "ebro",
-      "basin_name": "Ebro",
-      "capacity_hm3": 20.0,
-      "volume_hm3": 16.0,
+      "id": "urkulu",
+      "name": "Urkulu",
+      "basin": "cuencas-internas-del-pais-vasco",
+      "basin_name": "Cuencas Internas del País Vasco",
+      "capacity_hm3": 10.0,
+      "volume_hm3": 8.0,
       "pct": 80.0,
-      "date": "2026-11-24"
+      "date": "2026-12-01"
     },
     {
       "id": "olivargas",
@@ -846,7 +866,7 @@
       "capacity_hm3": 29.0,
       "volume_hm3": 23.0,
       "pct": 79.31,
-      "date": "2026-11-24"
+      "date": "2026-12-01"
     },
     {
       "id": "guadalhorce-guadalteba",
@@ -856,17 +876,7 @@
       "capacity_hm3": 312.0,
       "volume_hm3": 247.0,
       "pct": 79.17,
-      "date": "2026-11-24"
-    },
-    {
-      "id": "fresneda",
-      "name": "Fresneda",
-      "basin": "guadalquivir",
-      "basin_name": "Guadalquivir",
-      "capacity_hm3": 19.0,
-      "volume_hm3": 15.0,
-      "pct": 78.95,
-      "date": "2026-11-24"
+      "date": "2026-12-01"
     },
     {
       "id": "canales",
@@ -876,17 +886,37 @@
       "capacity_hm3": 71.0,
       "volume_hm3": 56.0,
       "pct": 78.87,
-      "date": "2026-11-24"
+      "date": "2026-12-01"
     },
     {
-      "id": "quiebrajano",
-      "name": "Quiebrajano",
-      "basin": "guadalquivir",
-      "basin_name": "Guadalquivir",
+      "id": "ribeira-a",
+      "name": "Ribeira, A",
+      "basin": "galicia-costa",
+      "basin_name": "Galicia Costa",
       "capacity_hm3": 33.0,
       "volume_hm3": 26.0,
       "pct": 78.79,
-      "date": "2026-11-24"
+      "date": "2026-12-01"
+    },
+    {
+      "id": "la-llosa-del-cavall",
+      "name": "La Llosa del Cavall",
+      "basin": "cuencas-internas-de-cataluna",
+      "basin_name": "Cuencas Internas de Cataluña",
+      "capacity_hm3": 80.0,
+      "volume_hm3": 63.0,
+      "pct": 78.75,
+      "date": "2026-12-01"
+    },
+    {
+      "id": "cijara",
+      "name": "Cijara",
+      "basin": "guadiana",
+      "basin_name": "Guadiana",
+      "capacity_hm3": 1505.0,
+      "volume_hm3": 1181.0,
+      "pct": 78.47,
+      "date": "2026-12-01"
     },
     {
       "id": "portaje",
@@ -896,17 +926,17 @@
       "capacity_hm3": 23.0,
       "volume_hm3": 18.0,
       "pct": 78.26,
-      "date": "2026-11-24"
+      "date": "2026-12-01"
     },
     {
-      "id": "cijara",
-      "name": "Cijara",
-      "basin": "guadiana",
-      "basin_name": "Guadiana",
-      "capacity_hm3": 1505.0,
-      "volume_hm3": 1176.0,
-      "pct": 78.14,
-      "date": "2026-11-24"
+      "id": "barasona",
+      "name": "Barasona",
+      "basin": "ebro",
+      "basin_name": "Ebro",
+      "capacity_hm3": 92.0,
+      "volume_hm3": 72.0,
+      "pct": 78.26,
+      "date": "2026-12-01"
     },
     {
       "id": "llerena",
@@ -916,17 +946,17 @@
       "capacity_hm3": 9.0,
       "volume_hm3": 7.0,
       "pct": 77.78,
-      "date": "2026-11-24"
+      "date": "2026-12-01"
     },
     {
-      "id": "la-llosa-del-cavall",
-      "name": "La Llosa del Cavall",
-      "basin": "cuencas-internas-de-cataluna",
-      "basin_name": "Cuencas Internas de Cataluña",
-      "capacity_hm3": 80.0,
-      "volume_hm3": 62.0,
-      "pct": 77.5,
-      "date": "2026-11-24"
+      "id": "sta-uxia",
+      "name": "Sta Uxia",
+      "basin": "galicia-costa",
+      "basin_name": "Galicia Costa",
+      "capacity_hm3": 18.0,
+      "volume_hm3": 14.0,
+      "pct": 77.78,
+      "date": "2026-12-01"
     },
     {
       "id": "brena-ii-la",
@@ -934,29 +964,9 @@
       "basin": "guadalquivir",
       "basin_name": "Guadalquivir",
       "capacity_hm3": 823.0,
-      "volume_hm3": 637.0,
-      "pct": 77.4,
-      "date": "2026-11-24"
-    },
-    {
-      "id": "eiras",
-      "name": "Eiras",
-      "basin": "galicia-costa",
-      "basin_name": "Galicia Costa",
-      "capacity_hm3": 22.0,
-      "volume_hm3": 17.0,
-      "pct": 77.27,
-      "date": "2026-11-24"
-    },
-    {
-      "id": "canchales",
-      "name": "Canchales",
-      "basin": "guadiana",
-      "basin_name": "Guadiana",
-      "capacity_hm3": 26.0,
-      "volume_hm3": 20.0,
-      "pct": 76.92,
-      "date": "2026-11-24"
+      "volume_hm3": 638.0,
+      "pct": 77.52,
+      "date": "2026-12-01"
     },
     {
       "id": "marmolejo",
@@ -969,34 +979,24 @@
       "date": "2012-06-26"
     },
     {
-      "id": "castrelo",
-      "name": "Castrelo",
-      "basin": "mino-sil",
-      "basin_name": "Miño - Sil",
-      "capacity_hm3": 60.0,
-      "volume_hm3": 46.0,
-      "pct": 76.67,
-      "date": "2026-11-24"
-    },
-    {
-      "id": "siles",
-      "name": "Siles",
-      "basin": "guadalquivir",
-      "basin_name": "Guadalquivir",
-      "capacity_hm3": 30.0,
-      "volume_hm3": 23.0,
-      "pct": 76.67,
-      "date": "2026-11-24"
-    },
-    {
-      "id": "velle",
-      "name": "Velle",
-      "basin": "mino-sil",
-      "basin_name": "Miño - Sil",
+      "id": "lanuza",
+      "name": "Lanuza",
+      "basin": "ebro",
+      "basin_name": "Ebro",
       "capacity_hm3": 17.0,
       "volume_hm3": 13.0,
       "pct": 76.47,
-      "date": "2026-11-24"
+      "date": "2026-12-01"
+    },
+    {
+      "id": "quiebrajano",
+      "name": "Quiebrajano",
+      "basin": "guadalquivir",
+      "basin_name": "Guadalquivir",
+      "capacity_hm3": 33.0,
+      "volume_hm3": 25.0,
+      "pct": 75.76,
+      "date": "2026-12-01"
     },
     {
       "id": "yeguas",
@@ -1006,7 +1006,17 @@
       "capacity_hm3": 229.0,
       "volume_hm3": 173.0,
       "pct": 75.55,
-      "date": "2026-11-24"
+      "date": "2026-12-01"
+    },
+    {
+      "id": "rabanos",
+      "name": "Rábanos",
+      "basin": "duero",
+      "basin_name": "Duero",
+      "capacity_hm3": 8.0,
+      "volume_hm3": 6.0,
+      "pct": 75.0,
+      "date": "2026-12-01"
     },
     {
       "id": "ciurana",
@@ -1016,7 +1026,7 @@
       "capacity_hm3": 12.0,
       "volume_hm3": 9.0,
       "pct": 75.0,
-      "date": "2026-11-24"
+      "date": "2026-12-01"
     },
     {
       "id": "escales",
@@ -1026,17 +1036,7 @@
       "capacity_hm3": 152.0,
       "volume_hm3": 114.0,
       "pct": 75.0,
-      "date": "2026-11-24"
-    },
-    {
-      "id": "rioseco",
-      "name": "Rioseco",
-      "basin": "cantabrico-occidental",
-      "basin_name": "Cantábrico Occidental",
-      "capacity_hm3": 4.0,
-      "volume_hm3": 3.0,
-      "pct": 75.0,
-      "date": "2026-11-24"
+      "date": "2026-12-01"
     },
     {
       "id": "zufre",
@@ -1046,7 +1046,7 @@
       "capacity_hm3": 179.0,
       "volume_hm3": 134.0,
       "pct": 74.86,
-      "date": "2026-11-24"
+      "date": "2026-12-01"
     },
     {
       "id": "guadarranque",
@@ -1056,7 +1056,7 @@
       "capacity_hm3": 88.0,
       "volume_hm3": 65.0,
       "pct": 73.86,
-      "date": "2026-11-24"
+      "date": "2026-12-01"
     },
     {
       "id": "colomera",
@@ -1066,27 +1066,17 @@
       "capacity_hm3": 42.0,
       "volume_hm3": 31.0,
       "pct": 73.81,
-      "date": "2026-11-24"
+      "date": "2026-12-01"
     },
     {
-      "id": "santa-teresa",
-      "name": "Santa Teresa",
-      "basin": "duero",
-      "basin_name": "Duero",
-      "capacity_hm3": 496.0,
-      "volume_hm3": 364.0,
-      "pct": 73.39,
-      "date": "2026-11-24"
-    },
-    {
-      "id": "cancho-del-fresno",
-      "name": "Cancho del Fresno",
-      "basin": "guadiana",
-      "basin_name": "Guadiana",
-      "capacity_hm3": 15.0,
-      "volume_hm3": 11.0,
-      "pct": 73.33,
-      "date": "2026-11-24"
+      "id": "fresneda",
+      "name": "Fresneda",
+      "basin": "guadalquivir",
+      "basin_name": "Guadalquivir",
+      "capacity_hm3": 19.0,
+      "volume_hm3": 14.0,
+      "pct": 73.68,
+      "date": "2026-12-01"
     },
     {
       "id": "encinarejo",
@@ -1099,16 +1089,6 @@
       "date": "2012-06-26"
     },
     {
-      "id": "pena-la",
-      "name": "Peña, La",
-      "basin": "ebro",
-      "basin_name": "Ebro",
-      "capacity_hm3": 15.0,
-      "volume_hm3": 11.0,
-      "pct": 73.33,
-      "date": "2026-11-24"
-    },
-    {
       "id": "celemin",
       "name": "Celemín",
       "basin": "guadalete-barbate",
@@ -1116,17 +1096,17 @@
       "capacity_hm3": 45.0,
       "volume_hm3": 33.0,
       "pct": 73.33,
-      "date": "2026-11-24"
+      "date": "2026-12-01"
     },
     {
-      "id": "guadalmena",
-      "name": "Guadalmena",
-      "basin": "guadalquivir",
-      "basin_name": "Guadalquivir",
-      "capacity_hm3": 347.0,
-      "volume_hm3": 254.0,
-      "pct": 73.2,
-      "date": "2026-11-24"
+      "id": "canchales",
+      "name": "Canchales",
+      "basin": "guadiana",
+      "basin_name": "Guadiana",
+      "capacity_hm3": 26.0,
+      "volume_hm3": 19.0,
+      "pct": 73.08,
+      "date": "2026-12-01"
     },
     {
       "id": "orellana",
@@ -1136,7 +1116,7 @@
       "capacity_hm3": 824.0,
       "volume_hm3": 602.0,
       "pct": 73.06,
-      "date": "2026-11-24"
+      "date": "2026-12-01"
     },
     {
       "id": "torre-de-abrahan",
@@ -1146,7 +1126,37 @@
       "capacity_hm3": 183.0,
       "volume_hm3": 133.0,
       "pct": 72.68,
-      "date": "2026-11-24"
+      "date": "2026-12-01"
+    },
+    {
+      "id": "guadalmena",
+      "name": "Guadalmena",
+      "basin": "guadalquivir",
+      "basin_name": "Guadalquivir",
+      "capacity_hm3": 347.0,
+      "volume_hm3": 252.0,
+      "pct": 72.62,
+      "date": "2026-12-01"
+    },
+    {
+      "id": "el-naranjero",
+      "name": "El Naranjero",
+      "basin": "jucar",
+      "basin_name": "Júcar",
+      "capacity_hm3": 29.0,
+      "volume_hm3": 21.0,
+      "pct": 72.41,
+      "date": "2026-12-01"
+    },
+    {
+      "id": "santa-teresa",
+      "name": "Santa Teresa",
+      "basin": "duero",
+      "basin_name": "Duero",
+      "capacity_hm3": 496.0,
+      "volume_hm3": 359.0,
+      "pct": 72.38,
+      "date": "2026-12-01"
     },
     {
       "id": "bembezar",
@@ -1156,27 +1166,7 @@
       "capacity_hm3": 347.0,
       "volume_hm3": 251.0,
       "pct": 72.33,
-      "date": "2026-11-24"
-    },
-    {
-      "id": "sta-uxia",
-      "name": "Sta Uxia",
-      "basin": "galicia-costa",
-      "basin_name": "Galicia Costa",
-      "capacity_hm3": 18.0,
-      "volume_hm3": 13.0,
-      "pct": 72.22,
-      "date": "2026-11-24"
-    },
-    {
-      "id": "sau",
-      "name": "Sau",
-      "basin": "cuencas-internas-de-cataluna",
-      "basin_name": "Cuencas Internas de Cataluña",
-      "capacity_hm3": 169.0,
-      "volume_hm3": 122.0,
-      "pct": 72.19,
-      "date": "2026-11-24"
+      "date": "2026-12-01"
     },
     {
       "id": "tranco-de-beas",
@@ -1184,9 +1174,19 @@
       "basin": "guadalquivir",
       "basin_name": "Guadalquivir",
       "capacity_hm3": 506.0,
-      "volume_hm3": 363.0,
-      "pct": 71.74,
-      "date": "2026-11-24"
+      "volume_hm3": 364.0,
+      "pct": 71.94,
+      "date": "2026-12-01"
+    },
+    {
+      "id": "giribaile",
+      "name": "Giribaile",
+      "basin": "guadalquivir",
+      "basin_name": "Guadalquivir",
+      "capacity_hm3": 491.0,
+      "volume_hm3": 353.0,
+      "pct": 71.89,
+      "date": "2026-12-01"
     },
     {
       "id": "villar-del-rey",
@@ -1196,17 +1196,27 @@
       "capacity_hm3": 134.0,
       "volume_hm3": 96.0,
       "pct": 71.64,
-      "date": "2026-11-24"
+      "date": "2026-12-01"
     },
     {
-      "id": "giribaile",
-      "name": "Giribaile",
+      "id": "alarcon",
+      "name": "Alarcón",
+      "basin": "jucar",
+      "basin_name": "Júcar",
+      "capacity_hm3": 1118.0,
+      "volume_hm3": 799.0,
+      "pct": 71.47,
+      "date": "2026-12-01"
+    },
+    {
+      "id": "iznajar",
+      "name": "Iznájar",
       "basin": "guadalquivir",
       "basin_name": "Guadalquivir",
-      "capacity_hm3": 491.0,
-      "volume_hm3": 351.0,
-      "pct": 71.49,
-      "date": "2026-11-24"
+      "capacity_hm3": 981.0,
+      "volume_hm3": 701.0,
+      "pct": 71.46,
+      "date": "2026-12-01"
     },
     {
       "id": "brovales",
@@ -1216,7 +1226,7 @@
       "capacity_hm3": 7.0,
       "volume_hm3": 5.0,
       "pct": 71.43,
-      "date": "2026-11-24"
+      "date": "2026-12-01"
     },
     {
       "id": "fernandina-la",
@@ -1226,37 +1236,7 @@
       "capacity_hm3": 247.0,
       "volume_hm3": 176.0,
       "pct": 71.26,
-      "date": "2026-11-24"
-    },
-    {
-      "id": "iznajar",
-      "name": "Iznájar",
-      "basin": "guadalquivir",
-      "basin_name": "Guadalquivir",
-      "capacity_hm3": 981.0,
-      "volume_hm3": 697.0,
-      "pct": 71.05,
-      "date": "2026-11-24"
-    },
-    {
-      "id": "alarcon",
-      "name": "Alarcón",
-      "basin": "jucar",
-      "basin_name": "Júcar",
-      "capacity_hm3": 1118.0,
-      "volume_hm3": 792.0,
-      "pct": 70.84,
-      "date": "2026-11-24"
-    },
-    {
-      "id": "puente-nuevo",
-      "name": "Puente Nuevo",
-      "basin": "guadalquivir",
-      "basin_name": "Guadalquivir",
-      "capacity_hm3": 286.0,
-      "volume_hm3": 202.0,
-      "pct": 70.63,
-      "date": "2026-11-24"
+      "date": "2026-12-01"
     },
     {
       "id": "valmayor",
@@ -1264,9 +1244,49 @@
       "basin": "tajo",
       "basin_name": "Tajo",
       "capacity_hm3": 124.0,
+      "volume_hm3": 88.0,
+      "pct": 70.97,
+      "date": "2026-12-01"
+    },
+    {
+      "id": "eume",
+      "name": "Eume",
+      "basin": "galicia-costa",
+      "basin_name": "Galicia Costa",
+      "capacity_hm3": 123.0,
       "volume_hm3": 87.0,
-      "pct": 70.16,
-      "date": "2026-11-24"
+      "pct": 70.73,
+      "date": "2026-12-01"
+    },
+    {
+      "id": "sau",
+      "name": "Sau",
+      "basin": "cuencas-internas-de-cataluna",
+      "basin_name": "Cuencas Internas de Cataluña",
+      "capacity_hm3": 169.0,
+      "volume_hm3": 119.0,
+      "pct": 70.41,
+      "date": "2026-12-01"
+    },
+    {
+      "id": "puente-nuevo",
+      "name": "Puente Nuevo",
+      "basin": "guadalquivir",
+      "basin_name": "Guadalquivir",
+      "capacity_hm3": 286.0,
+      "volume_hm3": 201.0,
+      "pct": 70.28,
+      "date": "2026-12-01"
+    },
+    {
+      "id": "pias-san-agustin",
+      "name": "Pías (San Agustín)",
+      "basin": "mino-sil",
+      "basin_name": "Miño - Sil",
+      "capacity_hm3": 10.0,
+      "volume_hm3": 7.0,
+      "pct": 70.0,
+      "date": "2026-12-01"
     },
     {
       "id": "guiamets",
@@ -1276,7 +1296,7 @@
       "capacity_hm3": 10.0,
       "volume_hm3": 7.0,
       "pct": 70.0,
-      "date": "2026-11-24"
+      "date": "2026-12-01"
     },
     {
       "id": "monteagudo",
@@ -1286,27 +1306,7 @@
       "capacity_hm3": 10.0,
       "volume_hm3": 7.0,
       "pct": 70.0,
-      "date": "2026-11-24"
-    },
-    {
-      "id": "urkulu",
-      "name": "Urkulu",
-      "basin": "cuencas-internas-del-pais-vasco",
-      "basin_name": "Cuencas Internas del País Vasco",
-      "capacity_hm3": 10.0,
-      "volume_hm3": 7.0,
-      "pct": 70.0,
-      "date": "2026-11-24"
-    },
-    {
-      "id": "gergal",
-      "name": "Gergal",
-      "basin": "guadalquivir",
-      "basin_name": "Guadalquivir",
-      "capacity_hm3": 36.0,
-      "volume_hm3": 25.0,
-      "pct": 69.44,
-      "date": "2026-11-24"
+      "date": "2026-12-01"
     },
     {
       "id": "arenoso",
@@ -1316,17 +1316,7 @@
       "capacity_hm3": 167.0,
       "volume_hm3": 115.0,
       "pct": 68.86,
-      "date": "2026-11-24"
-    },
-    {
-      "id": "castro",
-      "name": "Castro",
-      "basin": "duero",
-      "basin_name": "Duero",
-      "capacity_hm3": 38.0,
-      "volume_hm3": 26.0,
-      "pct": 68.42,
-      "date": "2026-11-24"
+      "date": "2026-12-01"
     },
     {
       "id": "barbate",
@@ -1336,7 +1326,7 @@
       "capacity_hm3": 228.0,
       "volume_hm3": 156.0,
       "pct": 68.42,
-      "date": "2026-11-24"
+      "date": "2026-12-01"
     },
     {
       "id": "corumbel-bajo",
@@ -1346,7 +1336,7 @@
       "capacity_hm3": 19.0,
       "volume_hm3": 13.0,
       "pct": 68.42,
-      "date": "2026-11-24"
+      "date": "2026-12-01"
     },
     {
       "id": "sierra-boyera",
@@ -1356,7 +1346,17 @@
       "capacity_hm3": 41.0,
       "volume_hm3": 28.0,
       "pct": 68.29,
-      "date": "2026-11-24"
+      "date": "2026-12-01"
+    },
+    {
+      "id": "vadomojon",
+      "name": "Vadomojón",
+      "basin": "guadalquivir",
+      "basin_name": "Guadalquivir",
+      "capacity_hm3": 163.0,
+      "volume_hm3": 110.0,
+      "pct": 67.48,
+      "date": "2026-12-01"
     },
     {
       "id": "huesna",
@@ -1366,17 +1366,27 @@
       "capacity_hm3": 138.0,
       "volume_hm3": 93.0,
       "pct": 67.39,
-      "date": "2026-11-24"
+      "date": "2026-12-01"
     },
     {
-      "id": "vadomojon",
-      "name": "Vadomojón",
-      "basin": "guadalquivir",
-      "basin_name": "Guadalquivir",
-      "capacity_hm3": 163.0,
-      "volume_hm3": 109.0,
-      "pct": 66.87,
-      "date": "2026-11-24"
+      "id": "borbollon",
+      "name": "Borbollon",
+      "basin": "tajo",
+      "basin_name": "Tajo",
+      "capacity_hm3": 88.0,
+      "volume_hm3": 59.0,
+      "pct": 67.05,
+      "date": "2026-12-01"
+    },
+    {
+      "id": "bao",
+      "name": "Bao",
+      "basin": "mino-sil",
+      "basin_name": "Miño - Sil",
+      "capacity_hm3": 238.0,
+      "volume_hm3": 159.0,
+      "pct": 66.81,
+      "date": "2026-12-01"
     },
     {
       "id": "picadas",
@@ -1386,7 +1396,17 @@
       "capacity_hm3": 15.0,
       "volume_hm3": 10.0,
       "pct": 66.67,
-      "date": "2026-11-24"
+      "date": "2026-12-01"
+    },
+    {
+      "id": "cancho-del-fresno",
+      "name": "Cancho del Fresno",
+      "basin": "guadiana",
+      "basin_name": "Guadiana",
+      "capacity_hm3": 15.0,
+      "volume_hm3": 10.0,
+      "pct": 66.67,
+      "date": "2026-12-01"
     },
     {
       "id": "nogales",
@@ -1396,7 +1416,7 @@
       "capacity_hm3": 18.0,
       "volume_hm3": 12.0,
       "pct": 66.67,
-      "date": "2026-11-24"
+      "date": "2026-12-01"
     },
     {
       "id": "cantillana",
@@ -1407,6 +1427,16 @@
       "volume_hm3": 14.0,
       "pct": 66.67,
       "date": "2012-06-26"
+    },
+    {
+      "id": "gergal",
+      "name": "Gergal",
+      "basin": "guadalquivir",
+      "basin_name": "Guadalquivir",
+      "capacity_hm3": 36.0,
+      "volume_hm3": 24.0,
+      "pct": 66.67,
+      "date": "2026-12-01"
     },
     {
       "id": "hornachuelos",
@@ -1426,47 +1456,57 @@
       "capacity_hm3": 21.0,
       "volume_hm3": 14.0,
       "pct": 66.67,
-      "date": "2026-11-24"
+      "date": "2026-12-01"
     },
     {
-      "id": "ribeira-a",
-      "name": "Ribeira, A",
-      "basin": "galicia-costa",
-      "basin_name": "Galicia Costa",
-      "capacity_hm3": 33.0,
-      "volume_hm3": 22.0,
+      "id": "pena-la",
+      "name": "Peña, La",
+      "basin": "ebro",
+      "basin_name": "Ebro",
+      "capacity_hm3": 15.0,
+      "volume_hm3": 10.0,
       "pct": 66.67,
-      "date": "2026-11-24"
+      "date": "2026-12-01"
     },
     {
-      "id": "eume",
-      "name": "Eume",
-      "basin": "galicia-costa",
-      "basin_name": "Galicia Costa",
-      "capacity_hm3": 123.0,
-      "volume_hm3": 81.0,
-      "pct": 65.85,
-      "date": "2026-11-24"
+      "id": "azutan",
+      "name": "Azután",
+      "basin": "tajo",
+      "basin_name": "Tajo",
+      "capacity_hm3": 113.0,
+      "volume_hm3": 75.0,
+      "pct": 66.37,
+      "date": "2026-12-01"
     },
     {
-      "id": "fuensanta",
-      "name": "Fuensanta",
-      "basin": "segura",
-      "basin_name": "Segura",
-      "capacity_hm3": 210.0,
-      "volume_hm3": 138.0,
-      "pct": 65.71,
-      "date": "2026-11-24"
+      "id": "jerte-plasencia",
+      "name": "Jerte - Plasencia",
+      "basin": "tajo",
+      "basin_name": "Tajo",
+      "capacity_hm3": 59.0,
+      "volume_hm3": 39.0,
+      "pct": 66.1,
+      "date": "2026-12-01"
     },
     {
-      "id": "el-naranjero",
-      "name": "El Naranjero",
-      "basin": "jucar",
-      "basin_name": "Júcar",
-      "capacity_hm3": 29.0,
-      "volume_hm3": 19.0,
-      "pct": 65.52,
-      "date": "2026-11-24"
+      "id": "castro",
+      "name": "Castro",
+      "basin": "duero",
+      "basin_name": "Duero",
+      "capacity_hm3": 38.0,
+      "volume_hm3": 25.0,
+      "pct": 65.79,
+      "date": "2026-12-01"
+    },
+    {
+      "id": "iruena",
+      "name": "Irueña",
+      "basin": "duero",
+      "basin_name": "Duero",
+      "capacity_hm3": 110.0,
+      "volume_hm3": 72.0,
+      "pct": 65.45,
+      "date": "2026-12-01"
     },
     {
       "id": "navalcan",
@@ -1476,17 +1516,37 @@
       "capacity_hm3": 34.0,
       "volume_hm3": 22.0,
       "pct": 64.71,
-      "date": "2026-11-24"
+      "date": "2026-12-01"
     },
     {
-      "id": "iruena",
-      "name": "Irueña",
-      "basin": "duero",
-      "basin_name": "Duero",
-      "capacity_hm3": 110.0,
-      "volume_hm3": 71.0,
-      "pct": 64.55,
-      "date": "2026-11-24"
+      "id": "llauset",
+      "name": "Llauset",
+      "basin": "ebro",
+      "basin_name": "Ebro",
+      "capacity_hm3": 17.0,
+      "volume_hm3": 11.0,
+      "pct": 64.71,
+      "date": "2026-12-01"
+    },
+    {
+      "id": "bornos",
+      "name": "Bornos",
+      "basin": "guadalete-barbate",
+      "basin_name": "Guadalete-Barbate",
+      "capacity_hm3": 204.0,
+      "volume_hm3": 132.0,
+      "pct": 64.71,
+      "date": "2026-12-01"
+    },
+    {
+      "id": "caspe",
+      "name": "Caspe",
+      "basin": "ebro",
+      "basin_name": "Ebro",
+      "capacity_hm3": 82.0,
+      "volume_hm3": 53.0,
+      "pct": 64.63,
+      "date": "2026-12-01"
     },
     {
       "id": "retortillo",
@@ -1496,27 +1556,17 @@
       "capacity_hm3": 73.0,
       "volume_hm3": 47.0,
       "pct": 64.38,
-      "date": "2026-11-24"
+      "date": "2026-12-01"
     },
     {
-      "id": "campanana-la",
-      "name": "Campañana, La",
-      "basin": "mino-sil",
-      "basin_name": "Miño - Sil",
-      "capacity_hm3": 14.0,
-      "volume_hm3": 9.0,
+      "id": "fuensanta",
+      "name": "Fuensanta",
+      "basin": "segura",
+      "basin_name": "Segura",
+      "capacity_hm3": 210.0,
+      "volume_hm3": 135.0,
       "pct": 64.29,
-      "date": "2026-11-24"
-    },
-    {
-      "id": "bornos",
-      "name": "Bornos",
-      "basin": "guadalete-barbate",
-      "basin_name": "Guadalete-Barbate",
-      "capacity_hm3": 204.0,
-      "volume_hm3": 131.0,
-      "pct": 64.22,
-      "date": "2026-11-24"
+      "date": "2026-12-01"
     },
     {
       "id": "puentes-viejas",
@@ -1526,17 +1576,7 @@
       "capacity_hm3": 53.0,
       "volume_hm3": 34.0,
       "pct": 64.15,
-      "date": "2026-11-24"
-    },
-    {
-      "id": "barasona",
-      "name": "Barasona",
-      "basin": "ebro",
-      "basin_name": "Ebro",
-      "capacity_hm3": 92.0,
-      "volume_hm3": 59.0,
-      "pct": 64.13,
-      "date": "2026-11-24"
+      "date": "2026-12-01"
     },
     {
       "id": "zahara-el-gastor",
@@ -1546,17 +1586,7 @@
       "capacity_hm3": 223.0,
       "volume_hm3": 143.0,
       "pct": 64.13,
-      "date": "2026-11-24"
-    },
-    {
-      "id": "ruecas",
-      "name": "Ruecas",
-      "basin": "guadiana",
-      "basin_name": "Guadiana",
-      "capacity_hm3": 44.0,
-      "volume_hm3": 28.0,
-      "pct": 63.64,
-      "date": "2026-11-24"
+      "date": "2026-12-01"
     },
     {
       "id": "arquillo-de-san-blas",
@@ -1566,17 +1596,7 @@
       "capacity_hm3": 22.0,
       "volume_hm3": 14.0,
       "pct": 63.64,
-      "date": "2026-11-24"
-    },
-    {
-      "id": "ulldecona",
-      "name": "Ulldecona",
-      "basin": "jucar",
-      "basin_name": "Júcar",
-      "capacity_hm3": 11.0,
-      "volume_hm3": 7.0,
-      "pct": 63.64,
-      "date": "2026-11-24"
+      "date": "2026-12-01"
     },
     {
       "id": "atazar-el",
@@ -1584,39 +1604,9 @@
       "basin": "tajo",
       "basin_name": "Tajo",
       "capacity_hm3": 426.0,
-      "volume_hm3": 271.0,
-      "pct": 63.62,
-      "date": "2026-11-24"
-    },
-    {
-      "id": "caspe",
-      "name": "Caspe",
-      "basin": "ebro",
-      "basin_name": "Ebro",
-      "capacity_hm3": 82.0,
-      "volume_hm3": 52.0,
-      "pct": 63.41,
-      "date": "2026-11-24"
-    },
-    {
-      "id": "barca-la",
-      "name": "Barca, La",
-      "basin": "cantabrico-occidental",
-      "basin_name": "Cantábrico Occidental",
-      "capacity_hm3": 35.0,
-      "volume_hm3": 22.0,
-      "pct": 62.86,
-      "date": "2026-11-24"
-    },
-    {
-      "id": "rabanos",
-      "name": "Rábanos",
-      "basin": "duero",
-      "basin_name": "Duero",
-      "capacity_hm3": 8.0,
-      "volume_hm3": 5.0,
-      "pct": 62.5,
-      "date": "2026-11-24"
+      "volume_hm3": 270.0,
+      "pct": 63.38,
+      "date": "2026-12-01"
     },
     {
       "id": "san-rafael-de-navallana",
@@ -1626,17 +1616,7 @@
       "capacity_hm3": 160.0,
       "volume_hm3": 100.0,
       "pct": 62.5,
-      "date": "2026-11-24"
-    },
-    {
-      "id": "beznar",
-      "name": "Béznar",
-      "basin": "cuenca-mediterranea-andaluza",
-      "basin_name": "Cuenca Mediterránea Andaluza",
-      "capacity_hm3": 56.0,
-      "volume_hm3": 35.0,
-      "pct": 62.5,
-      "date": "2026-11-24"
+      "date": "2026-12-01"
     },
     {
       "id": "ibiur",
@@ -1646,7 +1626,7 @@
       "capacity_hm3": 8.0,
       "volume_hm3": 5.0,
       "pct": 62.5,
-      "date": "2026-11-24"
+      "date": "2026-12-01"
     },
     {
       "id": "la-muela",
@@ -1656,7 +1636,7 @@
       "capacity_hm3": 29.0,
       "volume_hm3": 18.0,
       "pct": 62.07,
-      "date": "2026-11-24"
+      "date": "2026-12-01"
     },
     {
       "id": "riosequillo",
@@ -1666,17 +1646,27 @@
       "capacity_hm3": 50.0,
       "volume_hm3": 31.0,
       "pct": 62.0,
-      "date": "2026-11-24"
+      "date": "2026-12-01"
     },
     {
-      "id": "bao",
-      "name": "Bao",
-      "basin": "mino-sil",
-      "basin_name": "Miño - Sil",
-      "capacity_hm3": 238.0,
-      "volume_hm3": 147.0,
-      "pct": 61.76,
-      "date": "2026-11-24"
+      "id": "santillana",
+      "name": "Santillana",
+      "basin": "tajo",
+      "basin_name": "Tajo",
+      "capacity_hm3": 91.0,
+      "volume_hm3": 56.0,
+      "pct": 61.54,
+      "date": "2026-12-01"
+    },
+    {
+      "id": "doiras",
+      "name": "Doiras",
+      "basin": "cantabrico-occidental",
+      "basin_name": "Cantábrico Occidental",
+      "capacity_hm3": 119.0,
+      "volume_hm3": 73.0,
+      "pct": 61.34,
+      "date": "2026-12-01"
     },
     {
       "id": "palmaces",
@@ -1686,7 +1676,7 @@
       "capacity_hm3": 31.0,
       "volume_hm3": 19.0,
       "pct": 61.29,
-      "date": "2026-11-24"
+      "date": "2026-12-01"
     },
     {
       "id": "boadella",
@@ -1696,7 +1686,7 @@
       "capacity_hm3": 62.0,
       "volume_hm3": 38.0,
       "pct": 61.29,
-      "date": "2026-11-24"
+      "date": "2026-12-01"
     },
     {
       "id": "lechago",
@@ -1706,7 +1696,7 @@
       "capacity_hm3": 18.0,
       "volume_hm3": 11.0,
       "pct": 61.11,
-      "date": "2026-11-24"
+      "date": "2026-12-01"
     },
     {
       "id": "banos",
@@ -1716,7 +1706,47 @@
       "capacity_hm3": 41.0,
       "volume_hm3": 25.0,
       "pct": 60.98,
-      "date": "2026-11-24"
+      "date": "2026-12-01"
+    },
+    {
+      "id": "arlanzon",
+      "name": "Arlanzón",
+      "basin": "duero",
+      "basin_name": "Duero",
+      "capacity_hm3": 23.0,
+      "volume_hm3": 14.0,
+      "pct": 60.87,
+      "date": "2026-12-01"
+    },
+    {
+      "id": "san-juan",
+      "name": "San Juan",
+      "basin": "tajo",
+      "basin_name": "Tajo",
+      "capacity_hm3": 148.0,
+      "volume_hm3": 90.0,
+      "pct": 60.81,
+      "date": "2026-12-01"
+    },
+    {
+      "id": "beznar",
+      "name": "Béznar",
+      "basin": "cuenca-mediterranea-andaluza",
+      "basin_name": "Cuenca Mediterránea Andaluza",
+      "capacity_hm3": 56.0,
+      "volume_hm3": 34.0,
+      "pct": 60.71,
+      "date": "2026-12-01"
+    },
+    {
+      "id": "cuerda-del-pozo",
+      "name": "Cuerda del Pozo",
+      "basin": "duero",
+      "basin_name": "Duero",
+      "capacity_hm3": 249.0,
+      "volume_hm3": 151.0,
+      "pct": 60.64,
+      "date": "2026-12-01"
     },
     {
       "id": "jarrama",
@@ -1726,17 +1756,7 @@
       "capacity_hm3": 43.0,
       "volume_hm3": 26.0,
       "pct": 60.47,
-      "date": "2026-11-24"
-    },
-    {
-      "id": "santillana",
-      "name": "Santillana",
-      "basin": "tajo",
-      "basin_name": "Tajo",
-      "capacity_hm3": 91.0,
-      "volume_hm3": 55.0,
-      "pct": 60.44,
-      "date": "2026-11-24"
+      "date": "2026-12-01"
     },
     {
       "id": "bermejales",
@@ -1746,27 +1766,17 @@
       "capacity_hm3": 103.0,
       "volume_hm3": 62.0,
       "pct": 60.19,
-      "date": "2026-11-24"
+      "date": "2026-12-01"
     },
     {
-      "id": "azutan",
-      "name": "Azután",
-      "basin": "tajo",
-      "basin_name": "Tajo",
-      "capacity_hm3": 113.0,
-      "volume_hm3": 68.0,
-      "pct": 60.18,
-      "date": "2026-11-24"
-    },
-    {
-      "id": "pias-san-agustin",
-      "name": "Pías (San Agustín)",
+      "id": "guistolas",
+      "name": "Guístolas",
       "basin": "mino-sil",
       "basin_name": "Miño - Sil",
-      "capacity_hm3": 10.0,
-      "volume_hm3": 6.0,
+      "capacity_hm3": 5.0,
+      "volume_hm3": 3.0,
       "pct": 60.0,
-      "date": "2026-11-24"
+      "date": "2026-12-01"
     },
     {
       "id": "martin-gonzalo",
@@ -1776,7 +1786,17 @@
       "capacity_hm3": 20.0,
       "volume_hm3": 12.0,
       "pct": 60.0,
-      "date": "2026-11-24"
+      "date": "2026-12-01"
+    },
+    {
+      "id": "ip",
+      "name": "Ip",
+      "basin": "ebro",
+      "basin_name": "Ebro",
+      "capacity_hm3": 5.0,
+      "volume_hm3": 3.0,
+      "pct": 60.0,
+      "date": "2026-12-01"
     },
     {
       "id": "parras-las",
@@ -1786,7 +1806,7 @@
       "capacity_hm3": 5.0,
       "volume_hm3": 3.0,
       "pct": 60.0,
-      "date": "2026-11-24"
+      "date": "2026-12-01"
     },
     {
       "id": "sistema-capdella",
@@ -1796,7 +1816,7 @@
       "capacity_hm3": 50.0,
       "volume_hm3": 30.0,
       "pct": 60.0,
-      "date": "2026-11-24"
+      "date": "2026-12-01"
     },
     {
       "id": "san-anton",
@@ -1806,27 +1826,27 @@
       "capacity_hm3": 5.0,
       "volume_hm3": 3.0,
       "pct": 60.0,
-      "date": "2026-11-24"
+      "date": "2026-12-01"
     },
     {
-      "id": "hurones-los",
-      "name": "Hurones, Los",
-      "basin": "guadalete-barbate",
-      "basin_name": "Guadalete-Barbate",
-      "capacity_hm3": 135.0,
-      "volume_hm3": 81.0,
-      "pct": 60.0,
-      "date": "2026-11-24"
+      "id": "santa-ana",
+      "name": "Santa Ana",
+      "basin": "ebro",
+      "basin_name": "Ebro",
+      "capacity_hm3": 237.0,
+      "volume_hm3": 142.0,
+      "pct": 59.92,
+      "date": "2026-12-01"
     },
     {
-      "id": "alcantara",
-      "name": "Alcántara",
-      "basin": "tajo",
-      "basin_name": "Tajo",
-      "capacity_hm3": 3162.0,
-      "volume_hm3": 1883.0,
-      "pct": 59.55,
-      "date": "2026-11-24"
+      "id": "fervenza",
+      "name": "Fervenza",
+      "basin": "galicia-costa",
+      "basin_name": "Galicia Costa",
+      "capacity_hm3": 104.0,
+      "volume_hm3": 62.0,
+      "pct": 59.62,
+      "date": "2026-12-01"
     },
     {
       "id": "el-vicario",
@@ -1836,17 +1856,37 @@
       "capacity_hm3": 32.0,
       "volume_hm3": 19.0,
       "pct": 59.38,
-      "date": "2026-11-24"
+      "date": "2026-12-01"
     },
     {
-      "id": "agueda",
-      "name": "Águeda",
-      "basin": "duero",
-      "basin_name": "Duero",
-      "capacity_hm3": 24.0,
-      "volume_hm3": 14.0,
-      "pct": 58.33,
-      "date": "2026-11-24"
+      "id": "hurones-los",
+      "name": "Hurones, Los",
+      "basin": "guadalete-barbate",
+      "basin_name": "Guadalete-Barbate",
+      "capacity_hm3": 135.0,
+      "volume_hm3": 80.0,
+      "pct": 59.26,
+      "date": "2026-12-01"
+    },
+    {
+      "id": "baserca",
+      "name": "Baserca",
+      "basin": "ebro",
+      "basin_name": "Ebro",
+      "capacity_hm3": 22.0,
+      "volume_hm3": 13.0,
+      "pct": 59.09,
+      "date": "2026-12-01"
+    },
+    {
+      "id": "pinilla",
+      "name": "Pinilla",
+      "basin": "tajo",
+      "basin_name": "Tajo",
+      "capacity_hm3": 38.0,
+      "volume_hm3": 22.0,
+      "pct": 57.89,
+      "date": "2026-12-01"
     },
     {
       "id": "pena",
@@ -1856,37 +1896,7 @@
       "capacity_hm3": 19.0,
       "volume_hm3": 11.0,
       "pct": 57.89,
-      "date": "2026-11-24"
-    },
-    {
-      "id": "cuerda-del-pozo",
-      "name": "Cuerda del Pozo",
-      "basin": "duero",
-      "basin_name": "Duero",
-      "capacity_hm3": 249.0,
-      "volume_hm3": 144.0,
-      "pct": 57.83,
-      "date": "2026-11-24"
-    },
-    {
-      "id": "valdecanas",
-      "name": "Valdecañas",
-      "basin": "tajo",
-      "basin_name": "Tajo",
-      "capacity_hm3": 1446.0,
-      "volume_hm3": 836.0,
-      "pct": 57.81,
-      "date": "2026-11-24"
-    },
-    {
-      "id": "santa-ana",
-      "name": "Santa Ana",
-      "basin": "ebro",
-      "basin_name": "Ebro",
-      "capacity_hm3": 237.0,
-      "volume_hm3": 137.0,
-      "pct": 57.81,
-      "date": "2026-11-24"
+      "date": "2026-12-01"
     },
     {
       "id": "negratin",
@@ -1894,9 +1904,29 @@
       "basin": "guadalquivir",
       "basin_name": "Guadalquivir",
       "capacity_hm3": 571.0,
-      "volume_hm3": 329.0,
-      "pct": 57.62,
-      "date": "2026-11-24"
+      "volume_hm3": 328.0,
+      "pct": 57.44,
+      "date": "2026-12-01"
+    },
+    {
+      "id": "oliana",
+      "name": "Oliana",
+      "basin": "ebro",
+      "basin_name": "Ebro",
+      "capacity_hm3": 101.0,
+      "volume_hm3": 58.0,
+      "pct": 57.43,
+      "date": "2026-12-01"
+    },
+    {
+      "id": "navamuno",
+      "name": "Navamuño",
+      "basin": "tajo",
+      "basin_name": "Tajo",
+      "capacity_hm3": 14.0,
+      "volume_hm3": 8.0,
+      "pct": 57.14,
+      "date": "2026-12-01"
     },
     {
       "id": "gasset",
@@ -1906,7 +1936,7 @@
       "capacity_hm3": 42.0,
       "volume_hm3": 24.0,
       "pct": 57.14,
-      "date": "2026-11-24"
+      "date": "2026-12-01"
     },
     {
       "id": "cierva-la",
@@ -1916,7 +1946,7 @@
       "capacity_hm3": 7.0,
       "volume_hm3": 4.0,
       "pct": 57.14,
-      "date": "2026-11-24"
+      "date": "2026-12-01"
     },
     {
       "id": "tort-lago",
@@ -1929,6 +1959,36 @@
       "date": "2006-09-26"
     },
     {
+      "id": "barca-la",
+      "name": "Barca, La",
+      "basin": "cantabrico-occidental",
+      "basin_name": "Cantábrico Occidental",
+      "capacity_hm3": 35.0,
+      "volume_hm3": 20.0,
+      "pct": 57.14,
+      "date": "2026-12-01"
+    },
+    {
+      "id": "alcantara",
+      "name": "Alcántara",
+      "basin": "tajo",
+      "basin_name": "Tajo",
+      "capacity_hm3": 3162.0,
+      "volume_hm3": 1788.0,
+      "pct": 56.55,
+      "date": "2026-12-01"
+    },
+    {
+      "id": "rialb",
+      "name": "Rialb",
+      "basin": "ebro",
+      "basin_name": "Ebro",
+      "capacity_hm3": 404.0,
+      "volume_hm3": 228.0,
+      "pct": 56.44,
+      "date": "2026-12-01"
+    },
+    {
       "id": "rumblar",
       "name": "Rumblar",
       "basin": "guadalquivir",
@@ -1936,17 +1996,7 @@
       "capacity_hm3": 140.0,
       "volume_hm3": 79.0,
       "pct": 56.43,
-      "date": "2026-11-24"
-    },
-    {
-      "id": "doiras",
-      "name": "Doiras",
-      "basin": "cantabrico-occidental",
-      "basin_name": "Cantábrico Occidental",
-      "capacity_hm3": 119.0,
-      "volume_hm3": 67.0,
-      "pct": 56.3,
-      "date": "2026-11-24"
+      "date": "2026-12-01"
     },
     {
       "id": "charco-redondo",
@@ -1956,7 +2006,7 @@
       "capacity_hm3": 82.0,
       "volume_hm3": 46.0,
       "pct": 56.1,
-      "date": "2026-11-24"
+      "date": "2026-12-01"
     },
     {
       "id": "uzquiza",
@@ -1966,7 +2016,7 @@
       "capacity_hm3": 75.0,
       "volume_hm3": 42.0,
       "pct": 56.0,
-      "date": "2026-11-24"
+      "date": "2026-12-01"
     },
     {
       "id": "jandula",
@@ -1976,7 +2026,17 @@
       "capacity_hm3": 325.0,
       "volume_hm3": 182.0,
       "pct": 56.0,
-      "date": "2026-11-24"
+      "date": "2026-12-01"
+    },
+    {
+      "id": "tranquera-la",
+      "name": "Tranquera, La",
+      "basin": "ebro",
+      "basin_name": "Ebro",
+      "capacity_hm3": 84.0,
+      "volume_hm3": 47.0,
+      "pct": 55.95,
+      "date": "2026-12-01"
     },
     {
       "id": "las-fitas",
@@ -1986,27 +2046,7 @@
       "capacity_hm3": 9.0,
       "volume_hm3": 5.0,
       "pct": 55.56,
-      "date": "2026-11-24"
-    },
-    {
-      "id": "rialb",
-      "name": "Rialb",
-      "basin": "ebro",
-      "basin_name": "Ebro",
-      "capacity_hm3": 404.0,
-      "volume_hm3": 224.0,
-      "pct": 55.45,
-      "date": "2026-11-24"
-    },
-    {
-      "id": "san-juan",
-      "name": "San Juan",
-      "basin": "tajo",
-      "basin_name": "Tajo",
-      "capacity_hm3": 148.0,
-      "volume_hm3": 82.0,
-      "pct": 55.41,
-      "date": "2026-11-24"
+      "date": "2026-12-01"
     },
     {
       "id": "cueva-foradada",
@@ -2016,17 +2056,17 @@
       "capacity_hm3": 29.0,
       "volume_hm3": 16.0,
       "pct": 55.17,
-      "date": "2026-11-24"
+      "date": "2026-12-01"
     },
     {
-      "id": "entrepenas",
-      "name": "Entrepeñas",
+      "id": "rivera-de-gata",
+      "name": "Rivera de Gata",
       "basin": "tajo",
       "basin_name": "Tajo",
-      "capacity_hm3": 886.0,
-      "volume_hm3": 488.0,
-      "pct": 55.08,
-      "date": "2026-11-24"
+      "capacity_hm3": 49.0,
+      "volume_hm3": 27.0,
+      "pct": 55.1,
+      "date": "2026-12-01"
     },
     {
       "id": "alcorlo",
@@ -2036,17 +2076,17 @@
       "capacity_hm3": 180.0,
       "volume_hm3": 99.0,
       "pct": 55.0,
-      "date": "2026-11-24"
+      "date": "2026-12-01"
     },
     {
-      "id": "tranquera-la",
-      "name": "Tranquera, La",
-      "basin": "ebro",
-      "basin_name": "Ebro",
-      "capacity_hm3": 84.0,
-      "volume_hm3": 46.0,
-      "pct": 54.76,
-      "date": "2026-11-24"
+      "id": "entrepenas",
+      "name": "Entrepeñas",
+      "basin": "tajo",
+      "basin_name": "Tajo",
+      "capacity_hm3": 886.0,
+      "volume_hm3": 485.0,
+      "pct": 54.74,
+      "date": "2026-12-01"
     },
     {
       "id": "cazalegas",
@@ -2056,7 +2096,17 @@
       "capacity_hm3": 11.0,
       "volume_hm3": 6.0,
       "pct": 54.55,
-      "date": "2026-11-24"
+      "date": "2026-12-01"
+    },
+    {
+      "id": "ruecas",
+      "name": "Ruecas",
+      "basin": "guadiana",
+      "basin_name": "Guadiana",
+      "capacity_hm3": 44.0,
+      "volume_hm3": 24.0,
+      "pct": 54.55,
+      "date": "2026-12-01"
     },
     {
       "id": "argos",
@@ -2066,7 +2116,17 @@
       "capacity_hm3": 11.0,
       "volume_hm3": 6.0,
       "pct": 54.55,
-      "date": "2026-11-24"
+      "date": "2026-12-01"
+    },
+    {
+      "id": "ulldecona",
+      "name": "Ulldecona",
+      "basin": "jucar",
+      "basin_name": "Júcar",
+      "capacity_hm3": 11.0,
+      "volume_hm3": 6.0,
+      "pct": 54.55,
+      "date": "2026-12-01"
     },
     {
       "id": "ibai-eder",
@@ -2076,17 +2136,7 @@
       "capacity_hm3": 11.0,
       "volume_hm3": 6.0,
       "pct": 54.55,
-      "date": "2026-11-24"
-    },
-    {
-      "id": "oliana",
-      "name": "Oliana",
-      "basin": "ebro",
-      "basin_name": "Ebro",
-      "capacity_hm3": 101.0,
-      "volume_hm3": 55.0,
-      "pct": 54.46,
-      "date": "2026-11-24"
+      "date": "2026-12-01"
     },
     {
       "id": "ullivarri",
@@ -2096,27 +2146,27 @@
       "capacity_hm3": 147.0,
       "volume_hm3": 80.0,
       "pct": 54.42,
-      "date": "2026-11-24"
+      "date": "2026-12-01"
     },
     {
-      "id": "guadalmellato",
-      "name": "Guadalmellato",
-      "basin": "guadalquivir",
-      "basin_name": "Guadalquivir",
-      "capacity_hm3": 162.0,
-      "volume_hm3": 88.0,
-      "pct": 54.32,
-      "date": "2026-11-24"
+      "id": "san-sebastian",
+      "name": "San Sebastián",
+      "basin": "mino-sil",
+      "basin_name": "Miño - Sil",
+      "capacity_hm3": 46.0,
+      "volume_hm3": 25.0,
+      "pct": 54.35,
+      "date": "2026-12-01"
     },
     {
-      "id": "acena",
-      "name": "Aceña",
-      "basin": "tajo",
-      "basin_name": "Tajo",
-      "capacity_hm3": 24.0,
-      "volume_hm3": 13.0,
-      "pct": 54.17,
-      "date": "2026-11-24"
+      "id": "tremp-o-talarn",
+      "name": "Tremp ó Talárn",
+      "basin": "ebro",
+      "basin_name": "Ebro",
+      "capacity_hm3": 227.0,
+      "volume_hm3": 123.0,
+      "pct": 54.19,
+      "date": "2026-12-01"
     },
     {
       "id": "horno-tejero",
@@ -2126,7 +2176,7 @@
       "capacity_hm3": 24.0,
       "volume_hm3": 13.0,
       "pct": 54.17,
-      "date": "2026-11-24"
+      "date": "2026-12-01"
     },
     {
       "id": "val-el",
@@ -2136,7 +2186,17 @@
       "capacity_hm3": 24.0,
       "volume_hm3": 13.0,
       "pct": 54.17,
-      "date": "2026-11-24"
+      "date": "2026-12-01"
+    },
+    {
+      "id": "chandrexa",
+      "name": "Chandrexa",
+      "basin": "mino-sil",
+      "basin_name": "Miño - Sil",
+      "capacity_hm3": 61.0,
+      "volume_hm3": 33.0,
+      "pct": 54.1,
+      "date": "2026-12-01"
     },
     {
       "id": "jose-toran",
@@ -2146,7 +2206,7 @@
       "capacity_hm3": 113.0,
       "volume_hm3": 61.0,
       "pct": 53.98,
-      "date": "2026-11-24"
+      "date": "2026-12-01"
     },
     {
       "id": "crevillente",
@@ -2156,17 +2216,17 @@
       "capacity_hm3": 13.0,
       "volume_hm3": 7.0,
       "pct": 53.85,
-      "date": "2026-11-24"
+      "date": "2026-12-01"
     },
     {
-      "id": "gabriel-y-galan",
-      "name": "Gabriel y Galán",
-      "basin": "tajo",
-      "basin_name": "Tajo",
-      "capacity_hm3": 924.0,
-      "volume_hm3": 494.0,
-      "pct": 53.46,
-      "date": "2026-11-24"
+      "id": "guadalmellato",
+      "name": "Guadalmellato",
+      "basin": "guadalquivir",
+      "basin_name": "Guadalquivir",
+      "capacity_hm3": 162.0,
+      "volume_hm3": 87.0,
+      "pct": 53.7,
+      "date": "2026-12-01"
     },
     {
       "id": "edrada-mao",
@@ -2176,37 +2236,37 @@
       "capacity_hm3": 15.0,
       "volume_hm3": 8.0,
       "pct": 53.33,
-      "date": "2026-11-24"
+      "date": "2026-12-01"
     },
     {
-      "id": "pinilla",
-      "name": "Pinilla",
+      "id": "valdecanas",
+      "name": "Valdecañas",
       "basin": "tajo",
       "basin_name": "Tajo",
-      "capacity_hm3": 38.0,
-      "volume_hm3": 20.0,
-      "pct": 52.63,
-      "date": "2026-11-24"
+      "capacity_hm3": 1446.0,
+      "volume_hm3": 764.0,
+      "pct": 52.84,
+      "date": "2026-12-01"
     },
     {
-      "id": "prada",
-      "name": "Prada",
-      "basin": "mino-sil",
-      "basin_name": "Miño - Sil",
-      "capacity_hm3": 122.0,
-      "volume_hm3": 64.0,
-      "pct": 52.46,
-      "date": "2026-11-24"
+      "id": "garcia-de-sola",
+      "name": "García de Sola",
+      "basin": "guadiana",
+      "basin_name": "Guadiana",
+      "capacity_hm3": 554.0,
+      "volume_hm3": 291.0,
+      "pct": 52.53,
+      "date": "2026-12-01"
     },
     {
-      "id": "arlanzon",
-      "name": "Arlanzón",
-      "basin": "duero",
-      "basin_name": "Duero",
-      "capacity_hm3": 23.0,
-      "volume_hm3": 12.0,
-      "pct": 52.17,
-      "date": "2026-11-24"
+      "id": "grado-el",
+      "name": "Grado, El",
+      "basin": "ebro",
+      "basin_name": "Ebro",
+      "capacity_hm3": 400.0,
+      "volume_hm3": 209.0,
+      "pct": 52.25,
+      "date": "2026-12-01"
     },
     {
       "id": "villar-el",
@@ -2216,17 +2276,7 @@
       "capacity_hm3": 23.0,
       "volume_hm3": 12.0,
       "pct": 52.17,
-      "date": "2026-11-24"
-    },
-    {
-      "id": "camarasa",
-      "name": "Camarasa",
-      "basin": "ebro",
-      "basin_name": "Ebro",
-      "capacity_hm3": 163.0,
-      "volume_hm3": 85.0,
-      "pct": 52.15,
-      "date": "2026-11-24"
+      "date": "2026-12-01"
     },
     {
       "id": "limonero",
@@ -2236,27 +2286,37 @@
       "capacity_hm3": 25.0,
       "volume_hm3": 13.0,
       "pct": 52.0,
-      "date": "2026-11-24"
+      "date": "2026-12-01"
     },
     {
-      "id": "fervenza",
-      "name": "Fervenza",
-      "basin": "galicia-costa",
-      "basin_name": "Galicia Costa",
-      "capacity_hm3": 104.0,
-      "volume_hm3": 54.0,
-      "pct": 51.92,
-      "date": "2026-11-24"
+      "id": "gabriel-y-galan",
+      "name": "Gabriel y Galán",
+      "basin": "tajo",
+      "basin_name": "Tajo",
+      "capacity_hm3": 924.0,
+      "volume_hm3": 478.0,
+      "pct": 51.73,
+      "date": "2026-12-01"
     },
     {
-      "id": "garcia-de-sola",
-      "name": "García de Sola",
-      "basin": "guadiana",
-      "basin_name": "Guadiana",
-      "capacity_hm3": 554.0,
-      "volume_hm3": 287.0,
-      "pct": 51.81,
-      "date": "2026-11-24"
+      "id": "prada",
+      "name": "Prada",
+      "basin": "mino-sil",
+      "basin_name": "Miño - Sil",
+      "capacity_hm3": 122.0,
+      "volume_hm3": 63.0,
+      "pct": 51.64,
+      "date": "2026-12-01"
+    },
+    {
+      "id": "camarasa",
+      "name": "Camarasa",
+      "basin": "ebro",
+      "basin_name": "Ebro",
+      "capacity_hm3": 163.0,
+      "volume_hm3": 84.0,
+      "pct": 51.53,
+      "date": "2026-12-01"
     },
     {
       "id": "alsa-mediajo",
@@ -2266,7 +2326,17 @@
       "capacity_hm3": 33.0,
       "volume_hm3": 17.0,
       "pct": 51.52,
-      "date": "2026-11-24"
+      "date": "2026-12-01"
+    },
+    {
+      "id": "mansilla",
+      "name": "Mansilla",
+      "basin": "ebro",
+      "basin_name": "Ebro",
+      "capacity_hm3": 68.0,
+      "volume_hm3": 35.0,
+      "pct": 51.47,
+      "date": "2026-12-01"
     },
     {
       "id": "atance-el",
@@ -2276,7 +2346,7 @@
       "capacity_hm3": 35.0,
       "volume_hm3": 18.0,
       "pct": 51.43,
-      "date": "2026-11-24"
+      "date": "2026-12-01"
     },
     {
       "id": "urrunaga",
@@ -2286,7 +2356,7 @@
       "capacity_hm3": 72.0,
       "volume_hm3": 37.0,
       "pct": 51.39,
-      "date": "2026-11-24"
+      "date": "2026-12-01"
     },
     {
       "id": "la-cabezuela",
@@ -2296,17 +2366,27 @@
       "capacity_hm3": 43.0,
       "volume_hm3": 22.0,
       "pct": 51.16,
-      "date": "2026-11-24"
+      "date": "2026-12-01"
     },
     {
-      "id": "tremp-o-talarn",
-      "name": "Tremp ó Talárn",
+      "id": "ebro",
+      "name": "Ebro",
       "basin": "ebro",
       "basin_name": "Ebro",
-      "capacity_hm3": 227.0,
-      "volume_hm3": 114.0,
-      "pct": 50.22,
-      "date": "2026-11-24"
+      "capacity_hm3": 541.0,
+      "volume_hm3": 271.0,
+      "pct": 50.09,
+      "date": "2026-12-01"
+    },
+    {
+      "id": "campanana-la",
+      "name": "Campañana, La",
+      "basin": "mino-sil",
+      "basin_name": "Miño - Sil",
+      "capacity_hm3": 14.0,
+      "volume_hm3": 7.0,
+      "pct": 50.0,
+      "date": "2026-12-01"
     },
     {
       "id": "requejada",
@@ -2316,17 +2396,17 @@
       "capacity_hm3": 66.0,
       "volume_hm3": 33.0,
       "pct": 50.0,
-      "date": "2026-11-24"
+      "date": "2026-12-01"
     },
     {
-      "id": "navamuno",
-      "name": "Navamuño",
+      "id": "acena",
+      "name": "Aceña",
       "basin": "tajo",
       "basin_name": "Tajo",
-      "capacity_hm3": 14.0,
-      "volume_hm3": 7.0,
+      "capacity_hm3": 24.0,
+      "volume_hm3": 12.0,
       "pct": 50.0,
-      "date": "2026-11-24"
+      "date": "2026-12-01"
     },
     {
       "id": "salor",
@@ -2336,7 +2416,7 @@
       "capacity_hm3": 14.0,
       "volume_hm3": 7.0,
       "pct": 50.0,
-      "date": "2026-11-24"
+      "date": "2026-12-01"
     },
     {
       "id": "boqueron",
@@ -2346,7 +2426,7 @@
       "capacity_hm3": 6.0,
       "volume_hm3": 3.0,
       "pct": 50.0,
-      "date": "2026-11-24"
+      "date": "2026-12-01"
     },
     {
       "id": "aguascebas",
@@ -2356,7 +2436,7 @@
       "capacity_hm3": 6.0,
       "volume_hm3": 3.0,
       "pct": 50.0,
-      "date": "2026-11-24"
+      "date": "2026-12-01"
     },
     {
       "id": "derivacion-retortillo",
@@ -2376,7 +2456,7 @@
       "capacity_hm3": 60.0,
       "volume_hm3": 30.0,
       "pct": 50.0,
-      "date": "2026-11-24"
+      "date": "2026-12-01"
     },
     {
       "id": "anchuricas",
@@ -2386,7 +2466,7 @@
       "capacity_hm3": 8.0,
       "volume_hm3": 4.0,
       "pct": 50.0,
-      "date": "2026-11-24"
+      "date": "2026-12-01"
     },
     {
       "id": "regajo",
@@ -2396,7 +2476,7 @@
       "capacity_hm3": 6.0,
       "volume_hm3": 3.0,
       "pct": 50.0,
-      "date": "2026-11-24"
+      "date": "2026-12-01"
     },
     {
       "id": "albina",
@@ -2406,7 +2486,7 @@
       "capacity_hm3": 6.0,
       "volume_hm3": 3.0,
       "pct": 50.0,
-      "date": "2026-11-24"
+      "date": "2026-12-01"
     },
     {
       "id": "certescans",
@@ -2416,7 +2496,17 @@
       "capacity_hm3": 16.0,
       "volume_hm3": 8.0,
       "pct": 50.0,
-      "date": "2026-11-24"
+      "date": "2026-12-01"
+    },
+    {
+      "id": "irabia",
+      "name": "Irabia",
+      "basin": "ebro",
+      "basin_name": "Ebro",
+      "capacity_hm3": 14.0,
+      "volume_hm3": 7.0,
+      "pct": 50.0,
+      "date": "2026-12-01"
     },
     {
       "id": "moneva",
@@ -2426,7 +2516,7 @@
       "capacity_hm3": 8.0,
       "volume_hm3": 4.0,
       "pct": 50.0,
-      "date": "2026-11-24"
+      "date": "2026-12-01"
     },
     {
       "id": "urdalur",
@@ -2436,7 +2526,17 @@
       "capacity_hm3": 6.0,
       "volume_hm3": 3.0,
       "pct": 50.0,
-      "date": "2026-11-24"
+      "date": "2026-12-01"
+    },
+    {
+      "id": "vadiello",
+      "name": "Vadiello",
+      "basin": "ebro",
+      "basin_name": "Ebro",
+      "capacity_hm3": 16.0,
+      "volume_hm3": 8.0,
+      "pct": 50.0,
+      "date": "2026-12-01"
     },
     {
       "id": "riocobo",
@@ -2446,7 +2546,7 @@
       "capacity_hm3": 6.0,
       "volume_hm3": 3.0,
       "pct": 50.0,
-      "date": "2026-11-24"
+      "date": "2026-12-01"
     },
     {
       "id": "almodovar",
@@ -2456,17 +2556,7 @@
       "capacity_hm3": 6.0,
       "volume_hm3": 3.0,
       "pct": 50.0,
-      "date": "2026-11-24"
-    },
-    {
-      "id": "ebro",
-      "name": "Ebro",
-      "basin": "ebro",
-      "basin_name": "Ebro",
-      "capacity_hm3": 541.0,
-      "volume_hm3": 270.0,
-      "pct": 49.91,
-      "date": "2026-11-24"
+      "date": "2026-12-01"
     },
     {
       "id": "alange",
@@ -2476,7 +2566,7 @@
       "capacity_hm3": 880.0,
       "volume_hm3": 432.0,
       "pct": 49.09,
-      "date": "2026-11-24"
+      "date": "2026-12-01"
     },
     {
       "id": "chanza",
@@ -2484,19 +2574,9 @@
       "basin": "guadiana",
       "basin_name": "Guadiana",
       "capacity_hm3": 386.0,
-      "volume_hm3": 189.0,
-      "pct": 48.96,
-      "date": "2026-11-24"
-    },
-    {
-      "id": "barcena",
-      "name": "Bárcena",
-      "basin": "mino-sil",
-      "basin_name": "Miño - Sil",
-      "capacity_hm3": 341.0,
-      "volume_hm3": 165.0,
-      "pct": 48.39,
-      "date": "2026-11-24"
+      "volume_hm3": 188.0,
+      "pct": 48.7,
+      "date": "2026-12-01"
     },
     {
       "id": "cenajo",
@@ -2506,47 +2586,17 @@
       "capacity_hm3": 472.0,
       "volume_hm3": 228.0,
       "pct": 48.31,
-      "date": "2026-11-24"
+      "date": "2026-12-01"
     },
     {
-      "id": "portas-las",
-      "name": "Portas, Las",
-      "basin": "mino-sil",
-      "basin_name": "Miño - Sil",
-      "capacity_hm3": 536.0,
-      "volume_hm3": 256.0,
-      "pct": 47.76,
-      "date": "2026-11-24"
-    },
-    {
-      "id": "gargaligas",
-      "name": "Gargáligas",
-      "basin": "guadiana",
-      "basin_name": "Guadiana",
+      "id": "eugui",
+      "name": "Eúgui",
+      "basin": "ebro",
+      "basin_name": "Ebro",
       "capacity_hm3": 21.0,
       "volume_hm3": 10.0,
       "pct": 47.62,
-      "date": "2026-11-24"
-    },
-    {
-      "id": "chandrexa",
-      "name": "Chandrexa",
-      "basin": "mino-sil",
-      "basin_name": "Miño - Sil",
-      "capacity_hm3": 61.0,
-      "volume_hm3": 29.0,
-      "pct": 47.54,
-      "date": "2026-11-24"
-    },
-    {
-      "id": "cenza",
-      "name": "Cenza",
-      "basin": "mino-sil",
-      "basin_name": "Miño - Sil",
-      "capacity_hm3": 40.0,
-      "volume_hm3": 19.0,
-      "pct": 47.5,
-      "date": "2026-11-24"
+      "date": "2026-12-01"
     },
     {
       "id": "cala",
@@ -2556,37 +2606,7 @@
       "capacity_hm3": 59.0,
       "volume_hm3": 28.0,
       "pct": 47.46,
-      "date": "2026-11-24"
-    },
-    {
-      "id": "tanes",
-      "name": "Tanes",
-      "basin": "cantabrico-occidental",
-      "basin_name": "Cantábrico Occidental",
-      "capacity_hm3": 38.0,
-      "volume_hm3": 18.0,
-      "pct": 47.37,
-      "date": "2026-11-24"
-    },
-    {
-      "id": "rosarito",
-      "name": "Rosarito",
-      "basin": "tajo",
-      "basin_name": "Tajo",
-      "capacity_hm3": 93.0,
-      "volume_hm3": 44.0,
-      "pct": 47.31,
-      "date": "2026-11-24"
-    },
-    {
-      "id": "albarellos",
-      "name": "Albarellos",
-      "basin": "mino-sil",
-      "basin_name": "Miño - Sil",
-      "capacity_hm3": 91.0,
-      "volume_hm3": 43.0,
-      "pct": 47.25,
-      "date": "2026-11-24"
+      "date": "2026-12-01"
     },
     {
       "id": "buendia",
@@ -2594,39 +2614,19 @@
       "basin": "tajo",
       "basin_name": "Tajo",
       "capacity_hm3": 1705.0,
-      "volume_hm3": 805.0,
-      "pct": 47.21,
-      "date": "2026-11-24"
+      "volume_hm3": 807.0,
+      "pct": 47.33,
+      "date": "2026-12-01"
     },
     {
-      "id": "lanuza",
-      "name": "Lanuza",
-      "basin": "ebro",
-      "basin_name": "Ebro",
-      "capacity_hm3": 17.0,
-      "volume_hm3": 8.0,
-      "pct": 47.06,
-      "date": "2026-11-24"
-    },
-    {
-      "id": "rivera-de-gata",
-      "name": "Rivera de Gata",
-      "basin": "tajo",
-      "basin_name": "Tajo",
-      "capacity_hm3": 49.0,
-      "volume_hm3": 23.0,
-      "pct": 46.94,
-      "date": "2026-11-24"
-    },
-    {
-      "id": "grado-el",
-      "name": "Grado, El",
-      "basin": "ebro",
-      "basin_name": "Ebro",
-      "capacity_hm3": 400.0,
-      "volume_hm3": 187.0,
-      "pct": 46.75,
-      "date": "2026-11-24"
+      "id": "burgomillodo",
+      "name": "Burgomillodo",
+      "basin": "duero",
+      "basin_name": "Duero",
+      "capacity_hm3": 15.0,
+      "volume_hm3": 7.0,
+      "pct": 46.67,
+      "date": "2026-12-01"
     },
     {
       "id": "canelles",
@@ -2636,7 +2636,7 @@
       "capacity_hm3": 688.0,
       "volume_hm3": 320.0,
       "pct": 46.51,
-      "date": "2026-11-24"
+      "date": "2026-12-01"
     },
     {
       "id": "calanda",
@@ -2646,7 +2646,7 @@
       "capacity_hm3": 54.0,
       "volume_hm3": 25.0,
       "pct": 46.3,
-      "date": "2026-11-24"
+      "date": "2026-12-01"
     },
     {
       "id": "montearagon",
@@ -2656,7 +2656,17 @@
       "capacity_hm3": 52.0,
       "volume_hm3": 24.0,
       "pct": 46.15,
-      "date": "2026-11-24"
+      "date": "2026-12-01"
+    },
+    {
+      "id": "agueda",
+      "name": "Águeda",
+      "basin": "duero",
+      "basin_name": "Duero",
+      "capacity_hm3": 24.0,
+      "volume_hm3": 11.0,
+      "pct": 45.83,
+      "date": "2026-12-01"
     },
     {
       "id": "conde-guadalhorce",
@@ -2666,27 +2676,17 @@
       "capacity_hm3": 83.0,
       "volume_hm3": 38.0,
       "pct": 45.78,
-      "date": "2026-11-24"
+      "date": "2026-12-01"
     },
     {
-      "id": "san-sebastian",
-      "name": "San Sebastián",
-      "basin": "mino-sil",
-      "basin_name": "Miño - Sil",
-      "capacity_hm3": 46.0,
-      "volume_hm3": 21.0,
-      "pct": 45.65,
-      "date": "2026-11-24"
-    },
-    {
-      "id": "la-toba",
-      "name": "La Toba",
-      "basin": "jucar",
-      "basin_name": "Júcar",
+      "id": "navacerrada",
+      "name": "Navacerrada",
+      "basin": "tajo",
+      "basin_name": "Tajo",
       "capacity_hm3": 11.0,
       "volume_hm3": 5.0,
       "pct": 45.45,
-      "date": "2026-11-24"
+      "date": "2026-12-01"
     },
     {
       "id": "saburo-lago",
@@ -2699,6 +2699,16 @@
       "date": "2006-09-26"
     },
     {
+      "id": "ordunte",
+      "name": "Ordunte",
+      "basin": "cantabrico-oriental",
+      "basin_name": "Cantábrico Oriental",
+      "capacity_hm3": 22.0,
+      "volume_hm3": 10.0,
+      "pct": 45.45,
+      "date": "2026-12-01"
+    },
+    {
       "id": "caceres-guadiloba",
       "name": "Cáceres - Guadiloba",
       "basin": "tajo",
@@ -2706,7 +2716,7 @@
       "capacity_hm3": 20.0,
       "volume_hm3": 9.0,
       "pct": 45.0,
-      "date": "2026-11-24"
+      "date": "2026-12-01"
     },
     {
       "id": "valuengo",
@@ -2716,7 +2726,7 @@
       "capacity_hm3": 20.0,
       "volume_hm3": 9.0,
       "pct": 45.0,
-      "date": "2026-11-24"
+      "date": "2026-12-01"
     },
     {
       "id": "agrio-aznalcollar",
@@ -2726,7 +2736,17 @@
       "capacity_hm3": 40.0,
       "volume_hm3": 18.0,
       "pct": 45.0,
-      "date": "2026-11-24"
+      "date": "2026-12-01"
+    },
+    {
+      "id": "barcena",
+      "name": "Bárcena",
+      "basin": "mino-sil",
+      "basin_name": "Miño - Sil",
+      "capacity_hm3": 341.0,
+      "volume_hm3": 153.0,
+      "pct": 44.87,
+      "date": "2026-12-01"
     },
     {
       "id": "francisco-abellan",
@@ -2736,7 +2756,47 @@
       "capacity_hm3": 58.0,
       "volume_hm3": 26.0,
       "pct": 44.83,
-      "date": "2026-11-24"
+      "date": "2026-12-01"
+    },
+    {
+      "id": "tanes",
+      "name": "Tanes",
+      "basin": "cantabrico-occidental",
+      "basin_name": "Cantábrico Occidental",
+      "capacity_hm3": 38.0,
+      "volume_hm3": 17.0,
+      "pct": 44.74,
+      "date": "2026-12-01"
+    },
+    {
+      "id": "sierra-brava",
+      "name": "Sierra Brava",
+      "basin": "guadiana",
+      "basin_name": "Guadiana",
+      "capacity_hm3": 233.0,
+      "volume_hm3": 104.0,
+      "pct": 44.64,
+      "date": "2026-12-01"
+    },
+    {
+      "id": "matalavilla",
+      "name": "Matalavilla",
+      "basin": "mino-sil",
+      "basin_name": "Miño - Sil",
+      "capacity_hm3": 65.0,
+      "volume_hm3": 29.0,
+      "pct": 44.62,
+      "date": "2026-12-01"
+    },
+    {
+      "id": "portas-las",
+      "name": "Portas, Las",
+      "basin": "mino-sil",
+      "basin_name": "Miño - Sil",
+      "capacity_hm3": 536.0,
+      "volume_hm3": 238.0,
+      "pct": 44.4,
+      "date": "2026-12-01"
     },
     {
       "id": "tajera-la",
@@ -2746,47 +2806,7 @@
       "capacity_hm3": 70.0,
       "volume_hm3": 31.0,
       "pct": 44.29,
-      "date": "2026-11-24"
-    },
-    {
-      "id": "mansilla",
-      "name": "Mansilla",
-      "basin": "ebro",
-      "basin_name": "Ebro",
-      "capacity_hm3": 68.0,
-      "volume_hm3": 30.0,
-      "pct": 44.12,
-      "date": "2026-11-24"
-    },
-    {
-      "id": "mequinenza",
-      "name": "Mequinenza",
-      "basin": "ebro",
-      "basin_name": "Ebro",
-      "capacity_hm3": 1534.0,
-      "volume_hm3": 676.0,
-      "pct": 44.07,
-      "date": "2026-11-24"
-    },
-    {
-      "id": "burguillo-puente-nuevo",
-      "name": "Burguillo - Puente Nuevo",
-      "basin": "tajo",
-      "basin_name": "Tajo",
-      "capacity_hm3": 217.0,
-      "volume_hm3": 95.0,
-      "pct": 43.78,
-      "date": "2026-11-24"
-    },
-    {
-      "id": "vadiello",
-      "name": "Vadiello",
-      "basin": "ebro",
-      "basin_name": "Ebro",
-      "capacity_hm3": 16.0,
-      "volume_hm3": 7.0,
-      "pct": 43.75,
-      "date": "2026-11-24"
+      "date": "2026-12-01"
     },
     {
       "id": "brena-la",
@@ -2799,14 +2819,24 @@
       "date": "2009-12-22"
     },
     {
-      "id": "concepcion",
-      "name": "Concepción",
-      "basin": "cuenca-mediterranea-andaluza",
-      "basin_name": "Cuenca Mediterránea Andaluza",
-      "capacity_hm3": 62.0,
-      "volume_hm3": 27.0,
-      "pct": 43.55,
-      "date": "2026-11-24"
+      "id": "belena",
+      "name": "Beleña",
+      "basin": "tajo",
+      "basin_name": "Tajo",
+      "capacity_hm3": 53.0,
+      "volume_hm3": 23.0,
+      "pct": 43.4,
+      "date": "2026-12-01"
+    },
+    {
+      "id": "mequinenza",
+      "name": "Mequinenza",
+      "basin": "ebro",
+      "basin_name": "Ebro",
+      "capacity_hm3": 1534.0,
+      "volume_hm3": 665.0,
+      "pct": 43.35,
+      "date": "2026-12-01"
     },
     {
       "id": "forata",
@@ -2816,7 +2846,17 @@
       "capacity_hm3": 37.0,
       "volume_hm3": 16.0,
       "pct": 43.24,
-      "date": "2026-11-24"
+      "date": "2026-12-01"
+    },
+    {
+      "id": "anarbe",
+      "name": "Añarbe",
+      "basin": "cantabrico-oriental",
+      "basin_name": "Cantábrico Oriental",
+      "capacity_hm3": 44.0,
+      "volume_hm3": 19.0,
+      "pct": 43.18,
+      "date": "2026-12-01"
     },
     {
       "id": "jarosa-la",
@@ -2826,7 +2866,7 @@
       "capacity_hm3": 7.0,
       "volume_hm3": 3.0,
       "pct": 42.86,
-      "date": "2026-11-24"
+      "date": "2026-12-01"
     },
     {
       "id": "torcon",
@@ -2836,7 +2876,27 @@
       "capacity_hm3": 7.0,
       "volume_hm3": 3.0,
       "pct": 42.86,
-      "date": "2026-11-24"
+      "date": "2026-12-01"
+    },
+    {
+      "id": "gargaligas",
+      "name": "Gargáligas",
+      "basin": "guadiana",
+      "basin_name": "Guadiana",
+      "capacity_hm3": 21.0,
+      "volume_hm3": 9.0,
+      "pct": 42.86,
+      "date": "2026-12-01"
+    },
+    {
+      "id": "cubillas",
+      "name": "Cubillas",
+      "basin": "guadalquivir",
+      "basin_name": "Guadalquivir",
+      "capacity_hm3": 21.0,
+      "volume_hm3": 9.0,
+      "pct": 42.86,
+      "date": "2026-12-01"
     },
     {
       "id": "mar-lago",
@@ -2856,7 +2916,7 @@
       "capacity_hm3": 87.0,
       "volume_hm3": 37.0,
       "pct": 42.53,
-      "date": "2026-11-24"
+      "date": "2026-12-01"
     },
     {
       "id": "puentes",
@@ -2866,7 +2926,7 @@
       "capacity_hm3": 26.0,
       "volume_hm3": 11.0,
       "pct": 42.31,
-      "date": "2026-11-24"
+      "date": "2026-12-01"
     },
     {
       "id": "guadalen",
@@ -2876,7 +2936,7 @@
       "capacity_hm3": 168.0,
       "volume_hm3": 71.0,
       "pct": 42.26,
-      "date": "2026-11-24"
+      "date": "2026-12-01"
     },
     {
       "id": "viboras",
@@ -2886,57 +2946,27 @@
       "capacity_hm3": 19.0,
       "volume_hm3": 8.0,
       "pct": 42.11,
-      "date": "2026-11-24"
+      "date": "2026-12-01"
     },
     {
-      "id": "sierra-brava",
-      "name": "Sierra Brava",
-      "basin": "guadiana",
-      "basin_name": "Guadiana",
-      "capacity_hm3": 233.0,
-      "volume_hm3": 97.0,
-      "pct": 41.63,
-      "date": "2026-11-24"
+      "id": "concepcion",
+      "name": "Concepción",
+      "basin": "cuenca-mediterranea-andaluza",
+      "basin_name": "Cuenca Mediterránea Andaluza",
+      "capacity_hm3": 62.0,
+      "volume_hm3": 26.0,
+      "pct": 41.94,
+      "date": "2026-12-01"
     },
     {
-      "id": "baserca",
-      "name": "Baserca",
-      "basin": "ebro",
-      "basin_name": "Ebro",
-      "capacity_hm3": 22.0,
-      "volume_hm3": 9.0,
-      "pct": 40.91,
-      "date": "2026-11-24"
-    },
-    {
-      "id": "anarbe",
-      "name": "Añarbe",
-      "basin": "cantabrico-oriental",
-      "basin_name": "Cantábrico Oriental",
-      "capacity_hm3": 44.0,
-      "volume_hm3": 18.0,
-      "pct": 40.91,
-      "date": "2026-11-24"
-    },
-    {
-      "id": "ordunte",
-      "name": "Ordunte",
-      "basin": "cantabrico-oriental",
-      "basin_name": "Cantábrico Oriental",
-      "capacity_hm3": 22.0,
-      "volume_hm3": 9.0,
-      "pct": 40.91,
-      "date": "2026-11-24"
-    },
-    {
-      "id": "almendra",
-      "name": "Almendra",
-      "basin": "duero",
-      "basin_name": "Duero",
-      "capacity_hm3": 2649.0,
-      "volume_hm3": 1075.0,
-      "pct": 40.58,
-      "date": "2026-11-24"
+      "id": "albarellos",
+      "name": "Albarellos",
+      "basin": "mino-sil",
+      "basin_name": "Miño - Sil",
+      "capacity_hm3": 91.0,
+      "volume_hm3": 38.0,
+      "pct": 41.76,
+      "date": "2026-12-01"
     },
     {
       "id": "aguilar",
@@ -2944,19 +2974,49 @@
       "basin": "duero",
       "basin_name": "Duero",
       "capacity_hm3": 247.0,
-      "volume_hm3": 100.0,
-      "pct": 40.49,
-      "date": "2026-11-24"
+      "volume_hm3": 103.0,
+      "pct": 41.7,
+      "date": "2026-12-01"
     },
     {
-      "id": "burgomillodo",
-      "name": "Burgomillodo",
-      "basin": "duero",
-      "basin_name": "Duero",
-      "capacity_hm3": 15.0,
-      "volume_hm3": 6.0,
+      "id": "burguillo-puente-nuevo",
+      "name": "Burguillo - Puente Nuevo",
+      "basin": "tajo",
+      "basin_name": "Tajo",
+      "capacity_hm3": 217.0,
+      "volume_hm3": 90.0,
+      "pct": 41.47,
+      "date": "2026-12-01"
+    },
+    {
+      "id": "mediano",
+      "name": "Mediano",
+      "basin": "ebro",
+      "basin_name": "Ebro",
+      "capacity_hm3": 436.0,
+      "volume_hm3": 180.0,
+      "pct": 41.28,
+      "date": "2026-12-01"
+    },
+    {
+      "id": "cecebre",
+      "name": "Cecebre",
+      "basin": "galicia-costa",
+      "basin_name": "Galicia Costa",
+      "capacity_hm3": 22.0,
+      "volume_hm3": 9.0,
+      "pct": 40.91,
+      "date": "2026-12-01"
+    },
+    {
+      "id": "cenza",
+      "name": "Cenza",
+      "basin": "mino-sil",
+      "basin_name": "Miño - Sil",
+      "capacity_hm3": 40.0,
+      "volume_hm3": 16.0,
       "pct": 40.0,
-      "date": "2026-11-24"
+      "date": "2026-12-01"
     },
     {
       "id": "portina-la",
@@ -2966,7 +3026,7 @@
       "capacity_hm3": 5.0,
       "volume_hm3": 2.0,
       "pct": 40.0,
-      "date": "2026-11-24"
+      "date": "2026-12-01"
     },
     {
       "id": "escarra",
@@ -2979,16 +3039,6 @@
       "date": "2006-09-26"
     },
     {
-      "id": "nagore",
-      "name": "Nagore",
-      "basin": "ebro",
-      "basin_name": "Ebro",
-      "capacity_hm3": 5.0,
-      "volume_hm3": 2.0,
-      "pct": 40.0,
-      "date": "2026-11-24"
-    },
-    {
       "id": "urdiceto",
       "name": "Urdiceto",
       "basin": "ebro",
@@ -2996,27 +3046,7 @@
       "capacity_hm3": 5.0,
       "volume_hm3": 2.0,
       "pct": 40.0,
-      "date": "2026-11-24"
-    },
-    {
-      "id": "mediano",
-      "name": "Mediano",
-      "basin": "ebro",
-      "basin_name": "Ebro",
-      "capacity_hm3": 436.0,
-      "volume_hm3": 173.0,
-      "pct": 39.68,
-      "date": "2026-11-24"
-    },
-    {
-      "id": "belena",
-      "name": "Beleña",
-      "basin": "tajo",
-      "basin_name": "Tajo",
-      "capacity_hm3": 53.0,
-      "volume_hm3": 21.0,
-      "pct": 39.62,
-      "date": "2026-11-24"
+      "date": "2026-12-01"
     },
     {
       "id": "porma-juan-benet",
@@ -3024,9 +3054,49 @@
       "basin": "duero",
       "basin_name": "Duero",
       "capacity_hm3": 318.0,
-      "volume_hm3": 125.0,
-      "pct": 39.31,
-      "date": "2026-11-24"
+      "volume_hm3": 127.0,
+      "pct": 39.94,
+      "date": "2026-12-01"
+    },
+    {
+      "id": "rosarito",
+      "name": "Rosarito",
+      "basin": "tajo",
+      "basin_name": "Tajo",
+      "capacity_hm3": 93.0,
+      "volume_hm3": 37.0,
+      "pct": 39.78,
+      "date": "2026-12-01"
+    },
+    {
+      "id": "riano",
+      "name": "Riaño",
+      "basin": "duero",
+      "basin_name": "Duero",
+      "capacity_hm3": 664.0,
+      "volume_hm3": 262.0,
+      "pct": 39.46,
+      "date": "2026-12-01"
+    },
+    {
+      "id": "arenos",
+      "name": "Arenós",
+      "basin": "jucar",
+      "basin_name": "Júcar",
+      "capacity_hm3": 137.0,
+      "volume_hm3": 54.0,
+      "pct": 39.42,
+      "date": "2026-12-01"
+    },
+    {
+      "id": "enciso",
+      "name": "Enciso",
+      "basin": "ebro",
+      "basin_name": "Ebro",
+      "capacity_hm3": 46.0,
+      "volume_hm3": 18.0,
+      "pct": 39.13,
+      "date": "2026-12-01"
     },
     {
       "id": "bolera-la",
@@ -3036,37 +3106,7 @@
       "capacity_hm3": 54.0,
       "volume_hm3": 21.0,
       "pct": 38.89,
-      "date": "2026-11-24"
-    },
-    {
-      "id": "barrie-de-la-maza",
-      "name": "Barrie de la Maza",
-      "basin": "galicia-costa",
-      "basin_name": "Galicia Costa",
-      "capacity_hm3": 31.0,
-      "volume_hm3": 12.0,
-      "pct": 38.71,
-      "date": "2026-11-24"
-    },
-    {
-      "id": "arenos",
-      "name": "Arenós",
-      "basin": "jucar",
-      "basin_name": "Júcar",
-      "capacity_hm3": 137.0,
-      "volume_hm3": 53.0,
-      "pct": 38.69,
-      "date": "2026-11-24"
-    },
-    {
-      "id": "riano",
-      "name": "Riaño",
-      "basin": "duero",
-      "basin_name": "Duero",
-      "capacity_hm3": 664.0,
-      "volume_hm3": 255.0,
-      "pct": 38.4,
-      "date": "2026-11-24"
+      "date": "2026-12-01"
     },
     {
       "id": "piedras",
@@ -3076,27 +3116,17 @@
       "capacity_hm3": 60.0,
       "volume_hm3": 23.0,
       "pct": 38.33,
-      "date": "2026-11-24"
+      "date": "2026-12-01"
     },
     {
-      "id": "cubillas",
-      "name": "Cubillas",
-      "basin": "guadalquivir",
-      "basin_name": "Guadalquivir",
-      "capacity_hm3": 21.0,
-      "volume_hm3": 8.0,
-      "pct": 38.1,
-      "date": "2026-11-24"
-    },
-    {
-      "id": "eugui",
-      "name": "Eúgui",
-      "basin": "ebro",
-      "basin_name": "Ebro",
-      "capacity_hm3": 21.0,
-      "volume_hm3": 8.0,
-      "pct": 38.1,
-      "date": "2026-11-24"
+      "id": "almendra",
+      "name": "Almendra",
+      "basin": "duero",
+      "basin_name": "Duero",
+      "capacity_hm3": 2649.0,
+      "volume_hm3": 1007.0,
+      "pct": 38.01,
+      "date": "2026-12-01"
     },
     {
       "id": "castro-el",
@@ -3106,7 +3136,7 @@
       "capacity_hm3": 8.0,
       "volume_hm3": 3.0,
       "pct": 37.5,
-      "date": "2026-11-24"
+      "date": "2026-12-01"
     },
     {
       "id": "zujar",
@@ -3114,19 +3144,9 @@
       "basin": "guadiana",
       "basin_name": "Guadiana",
       "capacity_hm3": 723.0,
-      "volume_hm3": 271.0,
-      "pct": 37.48,
-      "date": "2026-11-24"
-    },
-    {
-      "id": "enciso",
-      "name": "Enciso",
-      "basin": "ebro",
-      "basin_name": "Ebro",
-      "capacity_hm3": 46.0,
-      "volume_hm3": 17.0,
-      "pct": 36.96,
-      "date": "2026-11-24"
+      "volume_hm3": 270.0,
+      "pct": 37.34,
+      "date": "2026-12-01"
     },
     {
       "id": "sichar",
@@ -3136,7 +3156,7 @@
       "capacity_hm3": 49.0,
       "volume_hm3": 18.0,
       "pct": 36.73,
-      "date": "2026-11-24"
+      "date": "2026-12-01"
     },
     {
       "id": "alcollarin",
@@ -3146,7 +3166,7 @@
       "capacity_hm3": 52.0,
       "volume_hm3": 19.0,
       "pct": 36.54,
-      "date": "2026-11-24"
+      "date": "2026-12-01"
     },
     {
       "id": "san-salvador",
@@ -3156,37 +3176,7 @@
       "capacity_hm3": 137.0,
       "volume_hm3": 50.0,
       "pct": 36.5,
-      "date": "2026-11-24"
-    },
-    {
-      "id": "cervera",
-      "name": "Cervera",
-      "basin": "duero",
-      "basin_name": "Duero",
-      "capacity_hm3": 11.0,
-      "volume_hm3": 4.0,
-      "pct": 36.36,
-      "date": "2026-11-24"
-    },
-    {
-      "id": "navacerrada",
-      "name": "Navacerrada",
-      "basin": "tajo",
-      "basin_name": "Tajo",
-      "capacity_hm3": 11.0,
-      "volume_hm3": 4.0,
-      "pct": 36.36,
-      "date": "2026-11-24"
-    },
-    {
-      "id": "cecebre",
-      "name": "Cecebre",
-      "basin": "galicia-costa",
-      "basin_name": "Galicia Costa",
-      "capacity_hm3": 22.0,
-      "volume_hm3": 8.0,
-      "pct": 36.36,
-      "date": "2026-11-24"
+      "date": "2026-12-01"
     },
     {
       "id": "benageber",
@@ -3194,9 +3184,49 @@
       "basin": "jucar",
       "basin_name": "Júcar",
       "capacity_hm3": 228.0,
-      "volume_hm3": 82.0,
-      "pct": 35.96,
-      "date": "2026-11-24"
+      "volume_hm3": 83.0,
+      "pct": 36.4,
+      "date": "2026-12-01"
+    },
+    {
+      "id": "la-toba",
+      "name": "La Toba",
+      "basin": "jucar",
+      "basin_name": "Júcar",
+      "capacity_hm3": 11.0,
+      "volume_hm3": 4.0,
+      "pct": 36.36,
+      "date": "2026-12-01"
+    },
+    {
+      "id": "forcadas-as",
+      "name": "Forcadas, As",
+      "basin": "galicia-costa",
+      "basin_name": "Galicia Costa",
+      "capacity_hm3": 11.0,
+      "volume_hm3": 4.0,
+      "pct": 36.36,
+      "date": "2026-12-01"
+    },
+    {
+      "id": "conchas-las",
+      "name": "Conchas, Las",
+      "basin": "mino-sil",
+      "basin_name": "Miño - Sil",
+      "capacity_hm3": 80.0,
+      "volume_hm3": 29.0,
+      "pct": 36.25,
+      "date": "2026-12-01"
+    },
+    {
+      "id": "linares-del-arroyo",
+      "name": "Linares del Arroyo",
+      "basin": "duero",
+      "basin_name": "Duero",
+      "capacity_hm3": 58.0,
+      "volume_hm3": 21.0,
+      "pct": 36.21,
+      "date": "2026-12-01"
     },
     {
       "id": "castro-de-las-cogotas",
@@ -3206,7 +3236,17 @@
       "capacity_hm3": 59.0,
       "volume_hm3": 21.0,
       "pct": 35.59,
-      "date": "2026-11-24"
+      "date": "2026-12-01"
+    },
+    {
+      "id": "barrie-de-la-maza",
+      "name": "Barrie de la Maza",
+      "basin": "galicia-costa",
+      "basin_name": "Galicia Costa",
+      "capacity_hm3": 31.0,
+      "volume_hm3": 11.0,
+      "pct": 35.48,
+      "date": "2026-12-01"
     },
     {
       "id": "vega-del-jabalon",
@@ -3216,17 +3256,7 @@
       "capacity_hm3": 34.0,
       "volume_hm3": 12.0,
       "pct": 35.29,
-      "date": "2026-11-24"
-    },
-    {
-      "id": "la-pedrera",
-      "name": "La Pedrera",
-      "basin": "segura",
-      "basin_name": "Segura",
-      "capacity_hm3": 246.0,
-      "volume_hm3": 86.0,
-      "pct": 34.96,
-      "date": "2026-11-24"
+      "date": "2026-12-01"
     },
     {
       "id": "sistema-valle-de-aran",
@@ -3236,27 +3266,27 @@
       "capacity_hm3": 23.0,
       "volume_hm3": 8.0,
       "pct": 34.78,
-      "date": "2026-11-24"
+      "date": "2026-12-01"
     },
     {
-      "id": "linares-del-arroyo",
-      "name": "Linares del Arroyo",
+      "id": "la-pedrera",
+      "name": "La Pedrera",
+      "basin": "segura",
+      "basin_name": "Segura",
+      "capacity_hm3": 246.0,
+      "volume_hm3": 85.0,
+      "pct": 34.55,
+      "date": "2026-12-01"
+    },
+    {
+      "id": "camporredondo",
+      "name": "Camporredondo",
       "basin": "duero",
       "basin_name": "Duero",
-      "capacity_hm3": 58.0,
-      "volume_hm3": 20.0,
-      "pct": 34.48,
-      "date": "2026-11-24"
-    },
-    {
-      "id": "portodemouros",
-      "name": "Portodemouros",
-      "basin": "galicia-costa",
-      "basin_name": "Galicia Costa",
-      "capacity_hm3": 297.0,
-      "volume_hm3": 102.0,
-      "pct": 34.34,
-      "date": "2026-11-24"
+      "capacity_hm3": 70.0,
+      "volume_hm3": 24.0,
+      "pct": 34.29,
+      "date": "2026-12-01"
     },
     {
       "id": "pajares",
@@ -3266,27 +3296,27 @@
       "capacity_hm3": 35.0,
       "volume_hm3": 12.0,
       "pct": 34.29,
-      "date": "2026-11-24"
+      "date": "2026-12-01"
     },
     {
-      "id": "matalavilla",
-      "name": "Matalavilla",
-      "basin": "mino-sil",
-      "basin_name": "Miño - Sil",
-      "capacity_hm3": 65.0,
-      "volume_hm3": 22.0,
-      "pct": 33.85,
-      "date": "2026-11-24"
+      "id": "vado-el",
+      "name": "Vado, El",
+      "basin": "tajo",
+      "basin_name": "Tajo",
+      "capacity_hm3": 56.0,
+      "volume_hm3": 19.0,
+      "pct": 33.93,
+      "date": "2026-12-01"
     },
     {
-      "id": "conchas-las",
-      "name": "Conchas, Las",
-      "basin": "mino-sil",
-      "basin_name": "Miño - Sil",
-      "capacity_hm3": 80.0,
-      "volume_hm3": 27.0,
-      "pct": 33.75,
-      "date": "2026-11-24"
+      "id": "portodemouros",
+      "name": "Portodemouros",
+      "basin": "galicia-costa",
+      "basin_name": "Galicia Costa",
+      "capacity_hm3": 297.0,
+      "volume_hm3": 100.0,
+      "pct": 33.67,
+      "date": "2026-12-01"
     },
     {
       "id": "sallente",
@@ -3296,7 +3326,7 @@
       "capacity_hm3": 6.0,
       "volume_hm3": 2.0,
       "pct": 33.33,
-      "date": "2026-11-24"
+      "date": "2026-12-01"
     },
     {
       "id": "san-bartolome",
@@ -3306,7 +3336,7 @@
       "capacity_hm3": 6.0,
       "volume_hm3": 2.0,
       "pct": 33.33,
-      "date": "2026-11-24"
+      "date": "2026-12-01"
     },
     {
       "id": "sistema-aguas-limpias",
@@ -3316,7 +3346,7 @@
       "capacity_hm3": 18.0,
       "volume_hm3": 6.0,
       "pct": 33.33,
-      "date": "2026-11-24"
+      "date": "2026-12-01"
     },
     {
       "id": "alfilorios",
@@ -3326,7 +3356,7 @@
       "capacity_hm3": 9.0,
       "volume_hm3": 3.0,
       "pct": 33.33,
-      "date": "2026-11-24"
+      "date": "2026-12-01"
     },
     {
       "id": "somiedo-lagos",
@@ -3339,6 +3369,66 @@
       "date": "2017-09-26"
     },
     {
+      "id": "camarillas",
+      "name": "Camarillas",
+      "basin": "segura",
+      "basin_name": "Segura",
+      "capacity_hm3": 37.0,
+      "volume_hm3": 12.0,
+      "pct": 32.43,
+      "date": "2026-12-01"
+    },
+    {
+      "id": "itoiz",
+      "name": "Itoiz",
+      "basin": "ebro",
+      "basin_name": "Ebro",
+      "capacity_hm3": 417.0,
+      "volume_hm3": 133.0,
+      "pct": 31.89,
+      "date": "2026-12-01"
+    },
+    {
+      "id": "cernadilla",
+      "name": "Cernadilla",
+      "basin": "duero",
+      "basin_name": "Duero",
+      "capacity_hm3": 255.0,
+      "volume_hm3": 81.0,
+      "pct": 31.76,
+      "date": "2026-12-01"
+    },
+    {
+      "id": "pardo-el",
+      "name": "Pardo, El",
+      "basin": "tajo",
+      "basin_name": "Tajo",
+      "capacity_hm3": 45.0,
+      "volume_hm3": 14.0,
+      "pct": 31.11,
+      "date": "2026-12-01"
+    },
+    {
+      "id": "sotonera",
+      "name": "Sotonera",
+      "basin": "ebro",
+      "basin_name": "Ebro",
+      "capacity_hm3": 189.0,
+      "volume_hm3": 58.0,
+      "pct": 30.69,
+      "date": "2026-12-01"
+    },
+    {
+      "id": "puente-porto",
+      "name": "Puente Porto",
+      "basin": "duero",
+      "basin_name": "Duero",
+      "capacity_hm3": 23.0,
+      "volume_hm3": 7.0,
+      "pct": 30.43,
+      "date": "2026-12-01"
+    },
+    {
       "id": "casasola",
       "name": "Casasola",
       "basin": "cuenca-mediterranea-andaluza",
@@ -3346,17 +3436,7 @@
       "capacity_hm3": 23.0,
       "volume_hm3": 7.0,
       "pct": 30.43,
-      "date": "2026-11-24"
-    },
-    {
-      "id": "vado-el",
-      "name": "Vado, El",
-      "basin": "tajo",
-      "basin_name": "Tajo",
-      "capacity_hm3": 56.0,
-      "volume_hm3": 17.0,
-      "pct": 30.36,
-      "date": "2026-11-24"
+      "date": "2026-12-01"
     },
     {
       "id": "gonzalez-lacasa",
@@ -3366,37 +3446,17 @@
       "capacity_hm3": 33.0,
       "volume_hm3": 10.0,
       "pct": 30.3,
-      "date": "2026-11-24"
+      "date": "2026-12-01"
     },
     {
-      "id": "camporredondo",
-      "name": "Camporredondo",
-      "basin": "duero",
-      "basin_name": "Duero",
-      "capacity_hm3": 70.0,
-      "volume_hm3": 21.0,
-      "pct": 30.0,
-      "date": "2026-11-24"
-    },
-    {
-      "id": "itoiz",
-      "name": "Itoiz",
-      "basin": "ebro",
-      "basin_name": "Ebro",
-      "capacity_hm3": 417.0,
-      "volume_hm3": 125.0,
-      "pct": 29.98,
-      "date": "2026-11-24"
-    },
-    {
-      "id": "camarillas",
-      "name": "Camarillas",
-      "basin": "segura",
-      "basin_name": "Segura",
-      "capacity_hm3": 37.0,
-      "volume_hm3": 11.0,
-      "pct": 29.73,
-      "date": "2026-11-24"
+      "id": "salime",
+      "name": "Salime",
+      "basin": "cantabrico-occidental",
+      "basin_name": "Cantábrico Occidental",
+      "capacity_hm3": 266.0,
+      "volume_hm3": 80.0,
+      "pct": 30.08,
+      "date": "2026-12-01"
     },
     {
       "id": "burdalo",
@@ -3406,27 +3466,17 @@
       "capacity_hm3": 79.0,
       "volume_hm3": 23.0,
       "pct": 29.11,
-      "date": "2026-11-24"
+      "date": "2026-12-01"
     },
     {
-      "id": "cernadilla",
-      "name": "Cernadilla",
-      "basin": "duero",
-      "basin_name": "Duero",
-      "capacity_hm3": 255.0,
-      "volume_hm3": 74.0,
-      "pct": 29.02,
-      "date": "2026-11-24"
-    },
-    {
-      "id": "pardo-el",
-      "name": "Pardo, El",
-      "basin": "tajo",
-      "basin_name": "Tajo",
-      "capacity_hm3": 45.0,
-      "volume_hm3": 13.0,
-      "pct": 28.89,
-      "date": "2026-11-24"
+      "id": "belesar",
+      "name": "Belesar",
+      "basin": "mino-sil",
+      "basin_name": "Miño - Sil",
+      "capacity_hm3": 655.0,
+      "volume_hm3": 188.0,
+      "pct": 28.7,
+      "date": "2026-12-01"
     },
     {
       "id": "vilasouto",
@@ -3436,7 +3486,7 @@
       "capacity_hm3": 21.0,
       "volume_hm3": 6.0,
       "pct": 28.57,
-      "date": "2026-11-24"
+      "date": "2026-12-01"
     },
     {
       "id": "bachimana-lago",
@@ -3449,64 +3499,24 @@
       "date": "2006-09-26"
     },
     {
-      "id": "irabia",
-      "name": "Irabia",
-      "basin": "ebro",
-      "basin_name": "Ebro",
-      "capacity_hm3": 14.0,
-      "volume_hm3": 4.0,
-      "pct": 28.57,
-      "date": "2026-11-24"
-    },
-    {
       "id": "contreras",
       "name": "Contreras",
       "basin": "jucar",
       "basin_name": "Júcar",
       "capacity_hm3": 874.0,
-      "volume_hm3": 248.0,
-      "pct": 28.38,
-      "date": "2026-11-24"
+      "volume_hm3": 249.0,
+      "pct": 28.49,
+      "date": "2026-12-01"
     },
     {
-      "id": "salime",
-      "name": "Salime",
-      "basin": "cantabrico-occidental",
-      "basin_name": "Cantábrico Occidental",
-      "capacity_hm3": 266.0,
-      "volume_hm3": 73.0,
-      "pct": 27.44,
-      "date": "2026-11-24"
-    },
-    {
-      "id": "forcadas-as",
-      "name": "Forcadas, As",
-      "basin": "galicia-costa",
-      "basin_name": "Galicia Costa",
-      "capacity_hm3": 11.0,
-      "volume_hm3": 3.0,
-      "pct": 27.27,
-      "date": "2026-11-24"
-    },
-    {
-      "id": "casares-de-arbas",
-      "name": "Casares de Arbas",
-      "basin": "duero",
-      "basin_name": "Duero",
-      "capacity_hm3": 37.0,
-      "volume_hm3": 10.0,
-      "pct": 27.03,
-      "date": "2026-11-24"
-    },
-    {
-      "id": "ricobayo",
-      "name": "Ricobayo",
-      "basin": "duero",
-      "basin_name": "Duero",
-      "capacity_hm3": 1200.0,
-      "volume_hm3": 323.0,
-      "pct": 26.92,
-      "date": "2026-11-24"
+      "id": "bubal",
+      "name": "Búbal",
+      "basin": "ebro",
+      "basin_name": "Ebro",
+      "capacity_hm3": 64.0,
+      "volume_hm3": 18.0,
+      "pct": 28.12,
+      "date": "2026-12-01"
     },
     {
       "id": "salas",
@@ -3514,29 +3524,39 @@
       "basin": "mino-sil",
       "basin_name": "Miño - Sil",
       "capacity_hm3": 87.0,
-      "volume_hm3": 23.0,
-      "pct": 26.44,
-      "date": "2026-11-24"
+      "volume_hm3": 24.0,
+      "pct": 27.59,
+      "date": "2026-12-01"
     },
     {
-      "id": "puente-porto",
-      "name": "Puente Porto",
+      "id": "cervera",
+      "name": "Cervera",
       "basin": "duero",
       "basin_name": "Duero",
-      "capacity_hm3": 23.0,
-      "volume_hm3": 6.0,
-      "pct": 26.09,
-      "date": "2026-11-24"
+      "capacity_hm3": 11.0,
+      "volume_hm3": 3.0,
+      "pct": 27.27,
+      "date": "2026-12-01"
     },
     {
-      "id": "loriguilla",
-      "name": "Loriguilla",
-      "basin": "jucar",
-      "basin_name": "Júcar",
-      "capacity_hm3": 73.0,
-      "volume_hm3": 19.0,
-      "pct": 26.03,
-      "date": "2026-11-24"
+      "id": "ricobayo",
+      "name": "Ricobayo",
+      "basin": "duero",
+      "basin_name": "Duero",
+      "capacity_hm3": 1200.0,
+      "volume_hm3": 316.0,
+      "pct": 26.33,
+      "date": "2026-12-01"
+    },
+    {
+      "id": "compuerto",
+      "name": "Compuerto",
+      "basin": "duero",
+      "basin_name": "Duero",
+      "capacity_hm3": 95.0,
+      "volume_hm3": 25.0,
+      "pct": 26.32,
+      "date": "2026-12-01"
     },
     {
       "id": "talave",
@@ -3546,37 +3566,27 @@
       "capacity_hm3": 35.0,
       "volume_hm3": 9.0,
       "pct": 25.71,
-      "date": "2026-11-24"
+      "date": "2026-12-01"
     },
     {
-      "id": "sotonera",
-      "name": "Sotonera",
-      "basin": "ebro",
-      "basin_name": "Ebro",
-      "capacity_hm3": 189.0,
-      "volume_hm3": 48.0,
-      "pct": 25.4,
-      "date": "2026-11-24"
-    },
-    {
-      "id": "belesar",
-      "name": "Belesar",
-      "basin": "mino-sil",
-      "basin_name": "Miño - Sil",
-      "capacity_hm3": 655.0,
-      "volume_hm3": 166.0,
-      "pct": 25.34,
-      "date": "2026-11-24"
-    },
-    {
-      "id": "compuerto",
-      "name": "Compuerto",
+      "id": "barrios-de-luna",
+      "name": "Barrios de Luna",
       "basin": "duero",
       "basin_name": "Duero",
-      "capacity_hm3": 95.0,
-      "volume_hm3": 24.0,
-      "pct": 25.26,
-      "date": "2026-11-24"
+      "capacity_hm3": 311.0,
+      "volume_hm3": 79.0,
+      "pct": 25.4,
+      "date": "2026-12-01"
+    },
+    {
+      "id": "yesa",
+      "name": "Yesa",
+      "basin": "ebro",
+      "basin_name": "Ebro",
+      "capacity_hm3": 470.0,
+      "volume_hm3": 119.0,
+      "pct": 25.32,
+      "date": "2026-12-01"
     },
     {
       "id": "amadorio",
@@ -3586,17 +3596,17 @@
       "capacity_hm3": 16.0,
       "volume_hm3": 4.0,
       "pct": 25.0,
-      "date": "2026-11-24"
+      "date": "2026-12-01"
     },
     {
-      "id": "bubal",
-      "name": "Búbal",
+      "id": "alloz",
+      "name": "Alloz",
       "basin": "ebro",
       "basin_name": "Ebro",
-      "capacity_hm3": 64.0,
-      "volume_hm3": 16.0,
+      "capacity_hm3": 84.0,
+      "volume_hm3": 21.0,
       "pct": 25.0,
-      "date": "2026-11-24"
+      "date": "2026-12-01"
     },
     {
       "id": "los-machos",
@@ -3606,17 +3616,27 @@
       "capacity_hm3": 12.0,
       "volume_hm3": 3.0,
       "pct": 25.0,
-      "date": "2026-11-24"
+      "date": "2026-12-01"
     },
     {
-      "id": "barrios-de-luna",
-      "name": "Barrios de Luna",
+      "id": "loriguilla",
+      "name": "Loriguilla",
+      "basin": "jucar",
+      "basin_name": "Júcar",
+      "capacity_hm3": 73.0,
+      "volume_hm3": 18.0,
+      "pct": 24.66,
+      "date": "2026-12-01"
+    },
+    {
+      "id": "casares-de-arbas",
+      "name": "Casares de Arbas",
       "basin": "duero",
       "basin_name": "Duero",
-      "capacity_hm3": 311.0,
-      "volume_hm3": 74.0,
-      "pct": 23.79,
-      "date": "2026-11-24"
+      "capacity_hm3": 37.0,
+      "volume_hm3": 9.0,
+      "pct": 24.32,
+      "date": "2026-12-01"
     },
     {
       "id": "beniarres",
@@ -3626,7 +3646,7 @@
       "capacity_hm3": 30.0,
       "volume_hm3": 7.0,
       "pct": 23.33,
-      "date": "2026-11-24"
+      "date": "2026-12-01"
     },
     {
       "id": "guadalest",
@@ -3636,17 +3656,7 @@
       "capacity_hm3": 13.0,
       "volume_hm3": 3.0,
       "pct": 23.08,
-      "date": "2026-11-24"
-    },
-    {
-      "id": "alloz",
-      "name": "Alloz",
-      "basin": "ebro",
-      "basin_name": "Ebro",
-      "capacity_hm3": 84.0,
-      "volume_hm3": 19.0,
-      "pct": 22.62,
-      "date": "2026-11-24"
+      "date": "2026-12-01"
     },
     {
       "id": "sistema-alto-caldares",
@@ -3656,17 +3666,17 @@
       "capacity_hm3": 18.0,
       "volume_hm3": 4.0,
       "pct": 22.22,
-      "date": "2026-11-24"
+      "date": "2026-12-01"
     },
     {
-      "id": "laverne",
-      "name": "Laverné",
-      "basin": "ebro",
-      "basin_name": "Ebro",
-      "capacity_hm3": 38.0,
-      "volume_hm3": 8.0,
-      "pct": 21.05,
-      "date": "2026-11-24"
+      "id": "rozas-las",
+      "name": "Rozas, Las",
+      "basin": "mino-sil",
+      "basin_name": "Miño - Sil",
+      "capacity_hm3": 28.0,
+      "volume_hm3": 6.0,
+      "pct": 21.43,
+      "date": "2026-12-01"
     },
     {
       "id": "bellus",
@@ -3676,17 +3686,17 @@
       "capacity_hm3": 69.0,
       "volume_hm3": 14.0,
       "pct": 20.29,
-      "date": "2026-11-24"
+      "date": "2026-12-01"
     },
     {
-      "id": "yesa",
-      "name": "Yesa",
-      "basin": "ebro",
-      "basin_name": "Ebro",
-      "capacity_hm3": 470.0,
-      "volume_hm3": 95.0,
-      "pct": 20.21,
-      "date": "2026-11-24"
+      "id": "villameca",
+      "name": "Villameca",
+      "basin": "duero",
+      "basin_name": "Duero",
+      "capacity_hm3": 20.0,
+      "volume_hm3": 4.0,
+      "pct": 20.0,
+      "date": "2026-12-01"
     },
     {
       "id": "cubilar",
@@ -3696,7 +3706,7 @@
       "capacity_hm3": 10.0,
       "volume_hm3": 2.0,
       "pct": 20.0,
-      "date": "2026-11-24"
+      "date": "2026-12-01"
     },
     {
       "id": "zocueca",
@@ -3716,7 +3726,7 @@
       "capacity_hm3": 20.0,
       "volume_hm3": 4.0,
       "pct": 20.0,
-      "date": "2026-11-24"
+      "date": "2026-12-01"
     },
     {
       "id": "bramatuero-alto",
@@ -3736,7 +3746,7 @@
       "capacity_hm3": 5.0,
       "volume_hm3": 1.0,
       "pct": 20.0,
-      "date": "2026-11-24"
+      "date": "2026-12-01"
     },
     {
       "id": "riudecanyes",
@@ -3746,7 +3756,7 @@
       "capacity_hm3": 5.0,
       "volume_hm3": 1.0,
       "pct": 20.0,
-      "date": "2026-11-24"
+      "date": "2026-12-01"
     },
     {
       "id": "canon-de-santolea",
@@ -3756,7 +3766,7 @@
       "capacity_hm3": 82.0,
       "volume_hm3": 15.0,
       "pct": 18.29,
-      "date": "2026-11-24"
+      "date": "2026-12-01"
     },
     {
       "id": "cornalbo",
@@ -3766,7 +3776,7 @@
       "capacity_hm3": 11.0,
       "volume_hm3": 2.0,
       "pct": 18.18,
-      "date": "2026-11-24"
+      "date": "2026-12-01"
     },
     {
       "id": "tous-la-ribera",
@@ -3776,7 +3786,7 @@
       "capacity_hm3": 379.0,
       "volume_hm3": 66.0,
       "pct": 17.41,
-      "date": "2026-11-24"
+      "date": "2026-12-01"
     },
     {
       "id": "finisterre",
@@ -3786,7 +3796,7 @@
       "capacity_hm3": 133.0,
       "volume_hm3": 23.0,
       "pct": 17.29,
-      "date": "2026-11-24"
+      "date": "2026-12-01"
     },
     {
       "id": "san-clemente",
@@ -3796,7 +3806,7 @@
       "capacity_hm3": 120.0,
       "volume_hm3": 20.0,
       "pct": 16.67,
-      "date": "2026-11-24"
+      "date": "2026-12-01"
     },
     {
       "id": "valdepatao",
@@ -3806,7 +3816,7 @@
       "capacity_hm3": 6.0,
       "volume_hm3": 1.0,
       "pct": 16.67,
-      "date": "2026-11-24"
+      "date": "2026-12-01"
     },
     {
       "id": "cohilla-la",
@@ -3816,17 +3826,17 @@
       "capacity_hm3": 12.0,
       "volume_hm3": 2.0,
       "pct": 16.67,
-      "date": "2026-11-24"
+      "date": "2026-12-01"
     },
     {
-      "id": "villameca",
-      "name": "Villameca",
-      "basin": "duero",
-      "basin_name": "Duero",
-      "capacity_hm3": 20.0,
-      "volume_hm3": 3.0,
-      "pct": 15.0,
-      "date": "2026-11-24"
+      "id": "laverne",
+      "name": "Laverné",
+      "basin": "ebro",
+      "basin_name": "Ebro",
+      "capacity_hm3": 38.0,
+      "volume_hm3": 6.0,
+      "pct": 15.79,
+      "date": "2026-12-01"
     },
     {
       "id": "beninar",
@@ -3836,7 +3846,7 @@
       "capacity_hm3": 70.0,
       "volume_hm3": 10.0,
       "pct": 14.29,
-      "date": "2026-11-24"
+      "date": "2026-12-01"
     },
     {
       "id": "torcas-las",
@@ -3846,17 +3856,7 @@
       "capacity_hm3": 7.0,
       "volume_hm3": 1.0,
       "pct": 14.29,
-      "date": "2026-11-24"
-    },
-    {
-      "id": "algeciras",
-      "name": "Algeciras",
-      "basin": "segura",
-      "basin_name": "Segura",
-      "capacity_hm3": 45.0,
-      "volume_hm3": 6.0,
-      "pct": 13.33,
-      "date": "2026-11-24"
+      "date": "2026-12-01"
     },
     {
       "id": "buseo",
@@ -3866,7 +3866,7 @@
       "capacity_hm3": 8.0,
       "volume_hm3": 1.0,
       "pct": 12.5,
-      "date": "2026-11-24"
+      "date": "2026-12-01"
     },
     {
       "id": "terroba",
@@ -3876,7 +3876,7 @@
       "capacity_hm3": 8.0,
       "volume_hm3": 1.0,
       "pct": 12.5,
-      "date": "2026-11-24"
+      "date": "2026-12-01"
     },
     {
       "id": "santomera",
@@ -3886,17 +3886,17 @@
       "capacity_hm3": 26.0,
       "volume_hm3": 3.0,
       "pct": 11.54,
-      "date": "2026-11-24"
+      "date": "2026-12-01"
     },
     {
-      "id": "rozas-las",
-      "name": "Rozas, Las",
-      "basin": "mino-sil",
-      "basin_name": "Miño - Sil",
-      "capacity_hm3": 28.0,
-      "volume_hm3": 3.0,
-      "pct": 10.71,
-      "date": "2026-11-24"
+      "id": "algeciras",
+      "name": "Algeciras",
+      "basin": "segura",
+      "basin_name": "Segura",
+      "capacity_hm3": 45.0,
+      "volume_hm3": 5.0,
+      "pct": 11.11,
+      "date": "2026-12-01"
     },
     {
       "id": "torre-del-aguila",
@@ -3906,7 +3906,7 @@
       "capacity_hm3": 66.0,
       "volume_hm3": 7.0,
       "pct": 10.61,
-      "date": "2026-11-24"
+      "date": "2026-12-01"
     },
     {
       "id": "cuevas-de-almanzora",
@@ -3916,17 +3916,7 @@
       "capacity_hm3": 168.0,
       "volume_hm3": 14.0,
       "pct": 8.33,
-      "date": "2026-11-24"
-    },
-    {
-      "id": "quentar",
-      "name": "Quéntar",
-      "basin": "guadalquivir",
-      "basin_name": "Guadalquivir",
-      "capacity_hm3": 14.0,
-      "volume_hm3": 1.0,
-      "pct": 7.14,
-      "date": "2026-11-24"
+      "date": "2026-12-01"
     },
     {
       "id": "santa-maria-de-belsue",
@@ -3936,7 +3926,7 @@
       "capacity_hm3": 14.0,
       "volume_hm3": 1.0,
       "pct": 7.14,
-      "date": "2026-11-24"
+      "date": "2026-12-01"
     },
     {
       "id": "catllar",
@@ -3956,7 +3946,7 @@
       "capacity_hm3": 104.0,
       "volume_hm3": 6.0,
       "pct": 5.77,
-      "date": "2026-11-24"
+      "date": "2026-12-01"
     },
     {
       "id": "escalona",
@@ -3966,7 +3956,7 @@
       "capacity_hm3": 99.0,
       "volume_hm3": 5.0,
       "pct": 5.05,
-      "date": "2026-11-24"
+      "date": "2026-12-01"
     },
     {
       "id": "santolea",
@@ -3976,7 +3966,7 @@
       "capacity_hm3": 65.0,
       "volume_hm3": 3.0,
       "pct": 4.62,
-      "date": "2026-11-24"
+      "date": "2026-12-01"
     },
     {
       "id": "alfonso-xiii",
@@ -3986,7 +3976,17 @@
       "capacity_hm3": 22.0,
       "volume_hm3": 1.0,
       "pct": 4.55,
-      "date": "2026-11-24"
+      "date": "2026-12-01"
+    },
+    {
+      "id": "quentar",
+      "name": "Quéntar",
+      "basin": "guadalquivir",
+      "basin_name": "Guadalquivir",
+      "capacity_hm3": 14.0,
+      "volume_hm3": 0.0,
+      "pct": 0.0,
+      "date": "2026-12-01"
     },
     {
       "id": "valdeinfierno",
@@ -3996,7 +3996,7 @@
       "capacity_hm3": 14.0,
       "volume_hm3": 0.0,
       "pct": 0.0,
-      "date": "2026-11-24"
+      "date": "2026-12-01"
     },
     {
       "id": "algar",
@@ -4006,7 +4006,7 @@
       "capacity_hm3": 6.0,
       "volume_hm3": 0.0,
       "pct": 0.0,
-      "date": "2026-11-24"
+      "date": "2026-12-01"
     },
     {
       "id": "respomuso",
